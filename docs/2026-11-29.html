@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-11-29 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-11-29</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日材料以非技术噪音为主，可用的新增信号集中在三处：Grok Bot 做家谱追踪的实操流程、levelsio 关于“RSA 可能被攻破”的十条防御清单（含明确的不确定性标注）、以及 Notion 官方给出的“agent 任务库与团队任务库分离”实践。其余多为政治/消费类内容，已剔除。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>6 条</span><span>35 推文</span><span class="sig sig-weak">信号 弱（技术密度低，且核心一条为“传闻 + 防御建议”，非确认事实）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">levelsio 给出“若 2048-bit RSA 被攻破”的十条迁移清单（明确标注为传闻）</h2>
+  <blockquote class="quote"><p>“There are still rumors that one of the frontier AI labs cracked 2048-bit RSA. Here are 10 ways how you can prepare, just in case you prefer to be paranoid”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>清单本身可当一次密码学资产盘点 checklist：SSH 换 Ed25519、TLS 1.3 + ECDSA、优先 X25519 + ML-KEM 混合、轮换无前向保密保护的 RSA 传输密钥、把 RSA 签名的更新包与 JWT 视为不可信、扫描 ECDSA 信任链里残留的 RSA CA。作者同时说明自己尚未全部执行，且这是传闻——不要当事实传播，但可作为“假设 RSA 失效”的演练题。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2126472666718613584" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">Notion 官方建议：agent 任务写进独立的 Agent Tasks 库，与团队 Tasks 库分开</h2>
+  <blockquote class="quote"><p>“have agents log their tasks in an Agent Tasks @NotionHQ database, separate from your team&#x27;s Tasks database… Context isn&#x27;t just static information, it&#x27;s real-time updates on what&#x27;s getting done.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>多 agent 协作时，把“agent 在做什么/卡在哪/待审”做成独立可查询状态面，比塞进人类任务列表更利于 review 与阻塞定位；本质是把 agent 运行状态当作 context 的一部分来设计。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2126650888341041571" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">用 Grok Bot 做家谱追踪的完整操作流程（含“每条事实必须引用来源”）</h2>
+  <blockquote class="quote"><p>“Make it cite a source for every fact and flag anything shaky. Our family legend about a name change? Still unproven, and it told me so instead of making something up.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>可复用的 agent 配方——单一职责（只做溯源）、先灌入全部已知信息含不确定的口述、喂原始物证（照片/信件/讣告）、接 FamilySearch 等记录源、强制逐条引用并标注存疑、最后按目标读者生成产物。核心是“强制引用 + 显式标注不确定”抑制编造。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2126751711285186891" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">levelsio 长文：AI 之后“创作者 vs 纯消费者”的分野</h2>
+  <blockquote class="quote"><p>“when anyone can make anything, it appears the differentiator becomes deciding to make something, and further deciding what to make”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对职业判断的一个视角——当产出成本持续下降，“决定做什么”和持续动手成为区分项；文中也点到数学家面对“最好的工作可能不在自己手里”的心理压力。属观点，非事实结论。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2126669478419386632" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">levelsio 用酒店数据验证“新建成酒店评分更高”，并在自家站点加了“建造年份”筛选</h2>
+  <blockquote class="quote"><p>“the most recently built hotels (like in the last 5 years) are also the highest rated hotels… Once a hotel hits 40 years, it reaches its absolute bottom”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>一个小的数据驱动产品迭代范例——先提出可证伪的直觉，用数据验证，再把结论做成产品里的一个筛选器；作者也承认“建造年代 vs 建筑质量”的因果难以从数据中分离。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2126740332264198353" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">本周高收藏开源项目清单：hop（无 U 盘装 Linux 双系统）、victory（用自有游戏文件在 Windows 上启动主机游戏）</h2>
+  <blockquote class="quote"><p>“hop — Install Linux alongside Windows on a PC without needing a USB stick… victory — Boots and renders a console game on a Windows PC from user-supplied game files”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>hop 的做法是在内置磁盘上构建安装器而非依赖 U 盘，MIT 许可，适合需要批量装机的场景；victory 为 GPL-3.0，需自备游戏文件。两者均为“可今天上手验证”的小工具。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2126884321508356603" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2126884335605424262" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 ITEM1 的 RSA 迁移清单——但请记住它是传闻触发的防御演练，不是已确认的攻破事件。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">levelsio 给出“若 2048-bit RSA 被攻破”的十条迁移清单（明确标注为传闻）</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Notion 官方建议：agent 任务写进独立的 Agent Tasks 库，与团队 Tasks 库分开</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">用 Grok Bot 做家谱追踪的完整操作流程（含“每条事实必须引用来源”）</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">levelsio 长文：AI 之后“创作者 vs 纯消费者”的分野</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">levelsio 用酒店数据验证“新建成酒店评分更高”，并在自家站点加了“建造年份”筛选</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">本周高收藏开源项目清单：hop（无 U 盘装 Linux 双系统）、victory（用自有游戏文件在 Windows 上启动主机游戏）</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-11-29 07:24 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
