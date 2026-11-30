@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-11-30 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-11-30</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日材料以消费级产品与基础设施新闻为主：Starlink 拿下新西兰航空全机队免费 Wi-Fi、Colossus 2 接入 TVA 电网；开发者侧值得看的是 Google 对账号误封的官方说明，以及一批自托管/agent 周边工具。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>8 条</span><span>40 推文</span><span class="sig sig-mid">信号 中（多为产品公告与工具介绍，缺少可验证的技术细节与数据）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="其他">其他</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">Google 官方回应账号误封：确认是自动化安全信号误判，与 Antigravity / Gemini 使用无关，明日起扩大短信验证</h2>
+  <blockquote class="quote"><p>“This was a mistake on our part, and has nothing to do with AI usage.” / “Starting tomorrow, we’re expanding the usage of SMS verification in situations like this”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对依赖 Google 账号做开发（含 Antigravity、Gemini）的团队，这是一条可引用的官方口径：误封来自反劫持风控的 false positive，而非模型使用违规；同时官方承诺违规时只停用单项服务、不牵连整个账号。建议把“账号被临时锁定”写进团队应急手册，优先走短信验证而非申诉排队。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127222026578563134" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">Google 补充说明：从明天起扩大短信验证覆盖，减少误封并加快自助恢复</h2>
+  <blockquote class="quote"><p>“We are significantly expanding the use of SMS verification in situations like this, so that even more suspensions can be resolved by the user directly.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是 ITEM1 的后续执行细节，属于同一事件的新增信息（时间点 + 具体措施）。对多账号/多地区团队，短信验证可用性直接决定恢复时长，值得提前确认绑定号码是否可用。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127253022636130380" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">levelsio 对 Google 封号机制提改进建议：单项违规只停该项服务，且可申诉</h2>
+  <blockquote class="quote"><p>“You do something bad on one product, you get suspended on that product only, and you can appeal / Not a domino effect where your entire account gets wiped”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是社区侧对 ITEM1/2 的回应，观点本身与 Google 官方说法（违规只停单项服务）方向一致，可作为讨论账号风控边界的引用素材。无新增技术信息。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127099729783951839" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">MacRemote 公开发布：让云端 ChatGPT / Claude 调用你 Mac 上指定的 CLI 与 MCP，刻意不做成远程 shell</h2>
+  <blockquote class="quote"><p>“它刻意不做成远程 shell，不能添加 bash 或 zsh，也没有管道、通配符或主目录符号展开” / “新应用接入须用六位数配对码批准，会修改状态的工具在执行前会先展示完整参数”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>给“想让云端 agent 用本地工具但不想暴露整机”的场景提供了一个权限收窄的参考设计：按工具/目录白名单共享、配对码授权、写操作前展示参数、服务端留在本机。注意材料称仓库建于 2026 年 6 月、11 月下旬才公开，star 数仅 220 量级，属早期项目；LICENSE 文件为 MIT（GitHub API 字段显示 NOASSERTION）。要求 macOS 26+。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127316108667686998" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">OpenSRE 登上 GitHub 热榜：CI 挂掉后自动拉日志/提交/监控指标，定位根因并向 PR 推修复待审</h2>
+  <blockquote class="quote"><p>“CI 挂掉后自动拉取日志、提交与监控指标，区分代码问题还是 CI 问题” / “支持自托管自有模型，可接入 K8s、Grafana、Datadog、Slack”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>与已发布过的“开源 CLI agent 读失败 CI 日志并推修复”主题相近，本条新增的是可接入的观测栈清单（K8s/Grafana/Datadog/Slack）与自托管模型选项。材料称 1.6 万+ star，未提供评测数据，落地前建议先在小仓库验证误报率。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127316072759951472" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Colossus 2 接入 TVA 电网，配大规模现场电池储能</h2>
+  <blockquote class="quote"><p>“Colossus 2 is now connected to the TVA grid. Welcome aboard, @SpaceX! ⚡ With large-scale battery storage on site…”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>与已发布过的“SpaceX 算力租赁涨价/降价”“Google 想租更多算力”属同一算力供给线索的后续：新增信息是供电侧落地（电网接入 + 现场储能）。对关注训练集群供给与电力约束的读者有参考价值，但材料未给出容量数字。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127183212132925751" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Air New Zealand 宣布全机队免费 Starlink Wi-Fi，2027 年初起分批上线</h2>
+  <blockquote class="quote"><p>“Domestic rollout starts early 2027, international jets follow mid-2027, with all jets connected by the end of 2028.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对经常跨洋出差/远程办公的开发者，这是可预期的“机上可用带宽”时间表（国内线 2027 初、国际线 2027 中、2028 年底全覆盖）。材料未披露带宽或资费细节。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127305184238096428（同事件另一条：https://x.com/i/web/status/2127104587685626143" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="其他">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-zinc">其他</span>
+  </div>
+  <h2 class="item-title">Samsung Good Lock 被逆向出 AI agent 技能文件：用自然语言改快捷面板主题与布局（未发布功能）</h2>
+  <blockquote class="quote"><p>“Samsung included four dedicated AI skill files, written specifically for AI agents.” / “The AI features are hidden code, not a released feature, and Samsung has not announced them.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>值得注意的不是功能本身，而是形态——APK 里直接放 SKILL.md 式的技能描述（自然语言示例、工具调用协议、参数定义、错误处理），说明“给 agent 的技能包”正在进入系统级应用的分发路径。属泄露信息，未经官方确认，勿当已发布能力规划。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127315871269798361" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 ITEM1 的 Google 官方说明——它直接关系到你用 Google 账号跑 Antigravity / Gemini 时的账号风险边界。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Google 官方回应账号误封：确认是自动化安全信号误判，与 Antigravity / Gemini 使用无关，明日起扩大短信验证</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Google 补充说明：从明天起扩大短信验证覆盖，减少误封并加快自助恢复</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">levelsio 对 Google 封号机制提改进建议：单项违规只停该项服务，且可申诉</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">MacRemote 公开发布：让云端 ChatGPT / Claude 调用你 Mac 上指定的 CLI 与 MCP，刻意不做成远程 shell</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">OpenSRE 登上 GitHub 热榜：CI 挂掉后自动拉日志/提交/监控指标，定位根因并向 PR 推修复待审</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">Colossus 2 接入 TVA 电网，配大规模现场电池储能</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">Air New Zealand 宣布全机队免费 Starlink Wi-Fi，2027 年初起分批上线</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">Samsung Good Lock 被逆向出 AI agent 技能文件：用自然语言改快捷面板主题与布局（未发布功能）</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-11-30 08:18 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
