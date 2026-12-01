@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-02 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-02</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今天最值得开发者注意的是安全侧：Salt Labs 披露三家大型平台的 MCP server 存在一键账号接管，以及 Hugging Face Spaces 被大规模用作钓鱼橱窗；模型侧则是 Anthropic 公开格密码理论论文（明确说明无现实威胁）与 OpenAI/sama 提出&quot;给超级智能设限&quot;的原则性表态。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>8 条</span><span>40 推文</span><span class="sig sig-mid">信号 中（安全披露与密码学论文信息量高，但多数条目缺少可复现细节）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Salt Labs 披露三家大型平台 MCP server 存在一键账号接管</h2>
+  <blockquote class="quote"><p>&quot;Salt Labs found one-click account takeovers in the MCP servers of a huge social network, a huge payment service and a huge collab platform. one link, one click, and the attacker drives your AI connection as you. names removed at their request. registered is not trusted&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>如果你在给 agent 接第三方 MCP server，&quot;已注册/已上架&quot;不等于可信；一键链接即可让攻击者以你的身份驱动 AI 连接。建议对 MCP 授权做最小权限、来源白名单与点击前确认。注意：原帖未说明三处是否已修复。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127777200317554765" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2127777648709656879（引" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">Anthropic 发布格密码理论论文：对 ML-KEM / ML-DSA 有渐进加速，但无现实威胁</h2>
+  <blockquote class="quote"><p>&quot;The results do not have practical, real-world consequences for today&#x27;s security systems... it does so only for very large key sizes... These results do, however, lower our long-term confidence in structured lattices&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>结论是继续推进后量子迁移，采用 hybrid 与可快速切换的 agile 方案；对做密码/安全工程的人，这是一份明确的&quot;长期风险信号而非当下漏洞&quot;。论文由未发布 Claude 模型参与发现，已与外部密码学家和美国政府共享草稿。</p></div>
+  <div class="item-src">
+    <span class="handle">@AnthropicAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127538548119339339" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">sama 提出&quot;限制超级智能相对人类的智能上限&quot;，并称需随安全信心逐步放开</h2>
+  <blockquote class="quote"><p>&quot;We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases... I love technology, and I love technological acceleration, but I love people more.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是政策/路线层面的表态，短期不影响 API 或产品；但对做 agent 安全评估、可监控性（monitorability）与对齐工程的人，是判断头部实验室优先级的一个信号。OpenAI 官方同步发文提出两条原则。</p></div>
+  <div class="item-src">
+    <span class="handle">@sama</span> <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127475421830852976" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2127474840118702200" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">3,501 个 Hugging Face Spaces 售卖假游戏外挂，背后 1,559 个 GitHub 仓库互刷 34 万 star</h2>
+  <blockquote class="quote"><p>&quot;3,501 Hugging Face Spaces selling fake game cheats. 1,559 GitHub repos behind them, propped up with 340,000 stars they traded with each other. no AI involved. the AI platform is just the shop window now. the prize is your passwords and your Steam login&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>AI 托管平台正被当作钓鱼前端使用，star 数已不能作为可信度指标。评估开源依赖或工具时，应看提交历史与维护者，而非 star 总量。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127770727428632871" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2127771257282109635" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">levelsio：Antigravity CLI 是 Google 版的 Claude Code，任意 Google 账号可免费试用（限额较低）</h2>
+  <blockquote class="quote"><p>&quot;Google has their own Claude Code essentially, and it&#x27;s called Antigravity CLI. You can use it for free with any Google account but you get lower limits&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>想低成本试 Google 新模型的编码能力，可用 Antigravity CLI 作为入口；注意免费额度限制，不适合作为生产主力。此为个人使用体验描述，非官方公告。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127780455626014983" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Google 侧数据：Gemini 4 带来新增支出，Carbon 首周 61% 为新用户</h2>
+  <blockquote class="quote"><p>&quot;61% of Carbon&#x27;s first-week spend was new to AI Gateway, and over half of Neon&#x27;s came from teams traditionally favoring Claude.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>可作为&quot;模型切换成本正在下降&quot;的观察指标——原本偏 Claude 的团队在新模型发布后出现迁移支出。属厂商侧口径数据，需谨慎解读。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127788958469816437" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Chrome DevTools 月度更新：DevTools MCP server 更新、Elements 可视化 position-area 编辑器</h2>
+  <blockquote class="quote"><p>&quot;DevTools MCP server updates, visual position-area editor in Elements, and Web Install manifest diagnostics in Application.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>DevTools MCP server 的更新对做浏览器自动化 agent 的人直接相关；position-area 可视化编辑器可减少手写 CSS 锚点定位的试错成本。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127786399378117017" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">Notion 用户实践：用 Notion 作为 agent 的&quot;大脑&quot;，规则、指令与任务结果统一归档</h2>
+  <blockquote class="quote"><p>&quot;I use @NotionHQ as the Brain... Notion will be used for documenting everything by AI, all the rules, all the agents instructions, and of course all the results of the tasks that goes into an inbox to review for us.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>把 agent 的规则与产出集中到一个可审阅的 inbox，比散落在 repo 里更利于非纯开发团队协作；与之前&quot;Agent Tasks 独立库&quot;的建议方向一致，可作为落地参考。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2127627373356953990" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 Salt Labs 的 MCP 一键接管披露——它直接关系到你给 agent 接的每一个第三方连接器。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Salt Labs 披露三家大型平台 MCP server 存在一键账号接管</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Anthropic 发布格密码理论论文：对 ML-KEM / ML-DSA 有渐进加速，但无现实威胁</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">sama 提出&quot;限制超级智能相对人类的智能上限&quot;，并称需随安全信心逐步放开</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">3,501 个 Hugging Face Spaces 售卖假游戏外挂，背后 1,559 个 GitHub 仓库互刷 34 万 star</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">levelsio：Antigravity CLI 是 Google 版的 Claude Code，任意 Google 账号可免费试用（限额较低）</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">Google 侧数据：Gemini 4 带来新增支出，Carbon 首周 61% 为新用户</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">Chrome DevTools 月度更新：DevTools MCP server 更新、Elements 可视化 position-area 编辑器</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">Notion 用户实践：用 Notion 作为 agent 的&quot;大脑&quot;，规则、指令与任务结果统一归档</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-01 16:01 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
