@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-04 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-04</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今天最值得工程团队动手的是两件事：Anthropic 把 Claude Managed Agents 纳入 Terraform 管理，agent 基础设施开始&quot;可版本化&quot;；以及八大厂联合声明加速迁移后量子密码，配套的自检命令已经能直接跑。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>8 条</span><span>40 推文</span><span class="sig sig-mid">信号 中（工程可操作项集中，但缺少重大模型发布）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Anthropic Terraform provider 进入公开 beta，Claude Managed Agents 可用代码定义</h2>
+  <blockquote class="quote"><p>&quot;The Anthropic Terraform provider is now in public beta. Define Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>agent 的环境、vault、skills、memory store、deployment 以及 service account / Workload Identity Federation / 客户托管密钥都能进 IaC 流水线，配合 terraform plan 做变更评审。对需要多环境、多团队共用 agent 平台的团队，这是把&quot;手工点控制台&quot;换成可审计流程的关键一步。</p></div>
+  <div class="item-src">
+    <span class="handle">@AnthropicAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128621163396088106" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2128621165103186256" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 联合声明支持加速 PQC 迁移</h2>
+  <blockquote class="quote"><p>&quot;We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是厂商层面的集体表态，意味着 TLS/SSH/签名链路的后量子迁移会从&quot;研究议题&quot;变成&quot;合规与采购要求&quot;。现在就该盘点自有服务里哪些还依赖经典密钥交换。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span> <span class="handle">@AnthropicAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128337212819357795" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2128328091781226844" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">levelsio 给出 SSH 后量子自检命令，并称自家服务器已完成迁移</h2>
+  <blockquote class="quote"><p>&quot;ssh -v -p &lt;port&gt; user@&lt;server&gt; exit 2&gt;&amp;1 | grep &#x27;kex: algorithm&#x27; … If you see \&quot;mlkem768x25519-sha256\&quot; you&#x27;re good&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>一条命令即可验证 SSH 密钥交换是否已走 ML-KEM 混合方案，适合作为团队 PQC 迁移的第一个可量化检查点。注意这只是 KEX 层，证书签名与静态加密仍需单独核查。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128543707595153603" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2128542436276437407" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Google DeepMind 为 Antigravity 推出 Scientific Literature 插件，单元格级溯源</h2>
+  <blockquote class="quote"><p>&quot;turn messy PDFs, figures, and Excel supplements into clean tables you can verify. Every cell links back to its exact source, and citations are checked against available full texts to confirm they back up the claim.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>在 1,036 篇论文上评测且未使用 LLM 自动评分器；在 Sainsbury Laboratory 把植物免疫数据库一周内扩充 85%（原库手工建了一年）。对做数据抽取/文献综述 agent 的人，这是&quot;可验证抽取&quot;的一个参考实现思路：单元格回链 + 全文引用核验。</p></div>
+  <div class="item-src">
+    <span class="handle">@GoogleDeepMind</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128651542769115552" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI 与 SpaceX 达成新协议，Astra 等模型继续留在 Build（原 Cursor）</h2>
+  <blockquote class="quote"><p>&quot;the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>此前模型在主流编码工具中的可用性存在不确定性，现在明确续上。依赖 Build/Cursor 工作流的团队短期内不必改迁移计划，但值得关注协议条款是否影响配额与定价。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128275305320399293" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">OpenAI 扩大与 Salesforce 合作：插件接入 ChatGPT 与 dots，Codex 进入 Salesforce</h2>
+  <blockquote class="quote"><p>&quot;The enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots … Salesforce will also make ChatGPT Enterprise and Codex available to all its developers and knowledge workers.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>企业侧 agent 落地的典型形态——在既有权限与审批流程内委派任务，而不是另起一套权限体系。做企业 agent 集成时，&quot;沿用宿主权限模型&quot;是可复用的设计约束。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128235894683648028" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI 基金会投入 1 亿美元启动 Frontier for All，支持非营利组织落地 AI</h2>
+  <blockquote class="quote"><p>&quot;The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities. Nonprofits can choose whichever AI tools best serve their work.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>明确允许非营利组织自选工具，而非绑定单一供应商；对做公益/公共部门 AI 项目的开发者，这是一个可申请的资助渠道。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128580034936087028" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI 谈对齐度量：固定任务评测 + 训练与内部部署监控 + 对抗审计三路并用</h2>
+  <blockquote class="quote"><p>&quot;We combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit failures. Each method has limitations, but together they provide stronger evidence for assessing misalignment risk.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对做 agent 安全评估的团队，这是一份&quot;多信号而非单一 benchmark&quot;的方法论声明；也提示能力代际提升后，上一代的评测证据不足以支撑下一代发布决策。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128551052429635794" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 Anthropic Terraform provider 那条——它把 agent 平台从&quot;控制台操作&quot;推进到&quot;可评审的基础设施代码&quot;，是当下最能直接落到工程流程里的变化。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Anthropic Terraform provider 进入公开 beta，Claude Managed Agents 可用代码定义</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 联合声明支持加速 PQC 迁移</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">levelsio 给出 SSH 后量子自检命令，并称自家服务器已完成迁移</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Google DeepMind 为 Antigravity 推出 Scientific Literature 插件，单元格级溯源</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">OpenAI 与 SpaceX 达成新协议，Astra 等模型继续留在 Build（原 Cursor）</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">OpenAI 扩大与 Salesforce 合作：插件接入 ChatGPT 与 dots，Codex 进入 Salesforce</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">OpenAI 基金会投入 1 亿美元启动 Frontier for All，支持非营利组织落地 AI</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">OpenAI 谈对齐度量：固定任务评测 + 训练与内部部署监控 + 对抗审计三路并用</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-04 01:03 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
