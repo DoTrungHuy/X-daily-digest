@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-05 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-05</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日材料里真正可用的技术信号不多：一条是 Grok Build 的 agent 按 NSA 后量子清单扫仓库并自动开 PR，一条是 Heretic 用推理期干预而非训练来改模型拒答行为；其余多为产品数据、观点与噪声。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>7 条</span><span>40 推文</span><span class="sig sig-weak">信号 弱（大量推文为无上下文短句、政治/加密话题与重复刷屏，可核实的技术新增有限）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Grok Build 的 agent 按 NSA 后量子清单审计仓库并自动开修复 PR</h2>
+  <blockquote class="quote"><p>“The NSA flagged EdDSA, the small curves, and RSA under 3072. Grok Build&#x27;s agents audit your repo for all of it and open the fixes as PRs, and eligible teams get $1,000 in credits.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>把密码学合规检查做成 agent 化的 PR 流水线，是 PQC 迁移落地的一种具体形态；注意这是厂商自述，未给出支持的算法覆盖范围、误报率与 PR 审核流程，接入前应先在非关键仓库验证。与此前“联合声明支持加速 PQC 迁移”“SSH 自检命令”属同一议题的后续工具化进展。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129088226921181504" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Heretic：不改训练、用数学与可配置 scorer 在推理期移除本地模型拒答</h2>
+  <blockquote class="quote"><p>“An open-source tool that removes refusals from a local language model without training it. Heretic steers model behavior with math and configurable scorers, so you can modify a model you run and save the result.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>属于推理期激活干预/导向（steering）路线，对研究“行为可控性与安全对齐边界”的开发者有参考价值；同时这类工具天然带滥用面，评估时应关注其是否保留可审计的配置与回滚。材料未给出方法细节与评测数据。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129100976242282985" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">Anthropic 公布自家预训练 loss 趋势，并讨论用 loss 作为前沿节奏指标的利弊</h2>
+  <blockquote class="quote"><p>“OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>两家先后公开 loss 曲线，说明“用 loss 做能力/风险节奏刻度”正在成为公开讨论的方法论问题；对做模型评估的人，值得读其对 loss 与实际能力脱钩、以及跨模型不可比性的论述。具体曲线数值未在推文中给出。</p></div>
+  <div class="item-src">
+    <span class="handle">@AnthropicAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128932614069444731" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Google 侧数据：Gemini 4 Neon 两周内 API 累计 100T tokens，Antigravity DAU 涨超 60%</h2>
+  <blockquote class="quote"><p>“Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and @Antigravity daily active users are now up over 60%+... Since launching Gemini 4, Google AI Ultra paid subs have more than doubled”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是此前“Gemini 4 带来新增支出、Carbon 首周 61% 新用户”的后续量化更新，可作为观察 Antigravity 生态增长的一手口径；均为厂商自报，无第三方核验，且“50% faster”指达到同一累计量的速度而非推理延迟。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129009868380279120" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Dulus：开源桌面/终端 agent，可操作文件、shell、浏览器与屏幕</h2>
+  <blockquote class="quote"><p>“From a failing test to a passing one while you watch and steer. Dulus is an open-source desktop and terminal agent that works in your files, shell, browser and screen.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>定位与既有编码 agent 重叠，差异点在“屏幕”这一层与可实时接管（watch and steer）；材料未披露权限模型、沙箱方式与许可证，涉及屏幕与 shell 全权限的 agent 应先看其隔离设计再试用。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129057186030768393" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">levelsio：SaaS 的经济性正被“人人自带廉价 AI 开发者”改写</h2>
+  <blockquote class="quote"><p>“SaaS could use the economies of scale of offering the same software to thousands of people... But now everyone has their own AI as a super cheap developer so you can pay for a $100/mo Claude/Codex subscription instead of $5,000/mo... And you have the benefit of finally being able to make it completely personalized”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>一个可检验的产品判断——定制化替代标准化的成本门槛下降，利好长尾/内部工具，不利于“同一功能卖给一千人”的通用 SaaS；他随后自我修正为“50x cheaper”，引用时注意这个量级是估算而非测算。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128798637958582422" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Notion 侧讨论：把 Notion 当作多 agent 共享上下文层</h2>
+  <blockquote class="quote"><p>“When it comes to coordinating work between humans and AI agents, I think @NotionHQ is the best place to store shared context right now. Especially when autonomous agents like Hermes and @bot need to work together on tasks.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>与此前“用 Notion 作为 agent 大脑”“Agent Tasks 独立库”的实践属同一脉络，新增点是多 agent 协作场景下的共享上下文；属社区观点与厂商转发，无实现细节或基准。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128731713182573038" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 Grok Build 的 PQC 仓库审计 agent——它是“合规检查变成 agent PR 流水线”的第一个具体样本。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Grok Build 的 agent 按 NSA 后量子清单审计仓库并自动开修复 PR</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Heretic：不改训练、用数学与可配置 scorer 在推理期移除本地模型拒答</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">Anthropic 公布自家预训练 loss 趋势，并讨论用 loss 作为前沿节奏指标的利弊</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Google 侧数据：Gemini 4 Neon 两周内 API 累计 100T tokens，Antigravity DAU 涨超 60%</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">Dulus：开源桌面/终端 agent，可操作文件、shell、浏览器与屏幕</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">levelsio：SaaS 的经济性正被“人人自带廉价 AI 开发者”改写</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">Notion 侧讨论：把 Notion 当作多 agent 共享上下文层</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-05 07:43 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
