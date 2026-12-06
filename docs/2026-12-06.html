@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-06 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-06</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日材料里真正可用的技术信号很少：一条是 OpenAI 与 Anthropic 罕见联署的“密码学进展”声明，另一条是 X 用 levelsio 的屏蔽名单训练反 AI 垃圾回复模型并已能识别约 60% 回复。其余多为政治、种族议题与币圈喊单，与 CS/agent 开发者无关，已剔除。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>5 条</span><span>40 推文</span><span class="sig sig-weak">信号 弱（技术类有效信息密度低，且关键声明内容被链接截断，无法核实细节）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI 与 Anthropic 联合就“近期密码学进展”发声明</h2>
+  <blockquote class="quote"><p>“Joint statement from OpenAI and Anthropic on recent advances in cryptography”（@OpenAI）；“Joint statement from Anthropic and OpenAI on recent advances in cryptography”（@AnthropicAI）；sama 回应“Very much appreciate this from Anthropic!”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>两家前沿实验室就密码学同题联署本身是少见信号，但推文正文只有标题、实质内容在链接里，材料中无法确认具体主张。对做安全/后量子迁移的团队，值得直接点开原文核对，不要据转述下结论。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span> <span class="handle">@AnthropicAI</span> <span class="handle">@sama</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129265016436334731" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2129264898932899987" target="_blank" rel="noopener">原文2</a><a class="src" href="https://x.com/i/web/status/2129286759980941733" target="_blank" rel="noopener">原文3</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">X 用 levelsio 的屏蔽名单训练反 AI 垃圾回复模型，已能识别约 60% 回复</h2>
+  <blockquote class="quote"><p>“@KKalu_tech have been able to spot 60% of my replies being AI spammers / Sixty percent! The majority of replies! … accounts who do AI reply spam become ineligible for monetization”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>平台侧开始用个人标注数据做垃圾内容分类，且把“AI 回复刷屏”与变现资格挂钩。做 agent 自动回复/增长工具的人要注意：批量自动回复正被当作滥用信号处理，不只是降权问题。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129430174035030491" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Notion 早期 alpha：把 Claude 或 Grok Bot 直接带进 Notion</h2>
+  <blockquote class="quote"><p>“24 PRs in prod this week for a new feature that&#x27;s now in very early alpha: bring Claude or Grok Bot into Notion. Your agent doesn&#x27;t have to live in a separate tab anymore, it lives with your docs, projects, and company context.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>方向是把 agent 放进文档/项目上下文里，而非独立标签页——与“agent 需要共享上下文层”的思路一致。仍是 very early alpha，别当稳定依赖。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129079030511210812" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Notion 发布 Notetaker，重点在团队会议归档与隐私分层</h2>
+  <blockquote class="quote"><p>“setting defaults for where shared meeting notes live, while still supporting private one-on-ones … Being able to file meetings and set personal preferences goes a long way”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对要落地会议记录 agent 的团队，值得参考其“共享笔记默认位置 + 一对一私密空间”的权限分层设计，这是企业内 agent 落地的常见卡点。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2128976259925291023" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">开源项目 happier：从手机/桌面/浏览器同时运行与操控多个 coding agent</h2>
+  <blockquote class="quote"><p>“Run and steer multiple coding agents from a phone, desktop or browser … It&#x27;s open source (MIT)”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>多 agent 并行 + 远程操控的轻量方案，MIT 许可可直接读实现。注意：该条来自无 handle 的 feed 汇总贴，项目本身未在材料中给出官方账号，采用前自行核实仓库。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129449492110012510" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 OpenAI/Anthropic 的密码学联合声明原文——这是唯一可能影响你技术决策的信号，其余多为噪音。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">OpenAI 与 Anthropic 联合就“近期密码学进展”发声明</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">X 用 levelsio 的屏蔽名单训练反 AI 垃圾回复模型，已能识别约 60% 回复</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">Notion 早期 alpha：把 Claude 或 Grok Bot 直接带进 Notion</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Notion 发布 Notetaker，重点在团队会议归档与隐私分层</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">开源项目 happier：从手机/桌面/浏览器同时运行与操控多个 coding agent</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-06 07:29 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
