@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-07 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-07</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今天材料里真正有工程价值的只有两条：OpenCLI 把已登录的 Chrome 变成 agent 可调用的命令行接口，以及 Gemini App 内嵌 Antigravity 后出现两套独立额度池。其余多为马斯克访谈片段、加密/后量子情绪化讨论和旅行生活贴，信号偏弱。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>6 条</span><span>40 推文</span><span class="sig sig-weak">信号 弱（技术增量集中在 2 条，其余为观点与生活类内容）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">OpenCLI：把已登录的网站变成命令行，供 agent 直接读写</h2>
+  <blockquote class="quote"><p>“让 AI 直接操作你已经登录的网站 / 不用再等它接管浏览器 / 也不用去求网站的 API……把网站变成命令行 / AI 像敲命令一样读网页 点按钮 填表单 抓数据”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>思路是复用用户已登录的 Chrome 会话，绕开 API 与浏览器接管，输出 JSON/CSV/Markdown；宣称已有 100+ 站点适配（小红书、B站、知乎、X 等），未适配站点可用 opencli-browser 技能现场操作或写适配器。对做 agent 工具链的人，值得评估的是“登录态复用 + 命令化”这一层的权限与风控边界，而非星数本身。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129808237440754066" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Gemini App 内嵌 Antigravity 入口，额度按两套池子分开计算</h2>
+  <blockquote class="quote"><p>“Gemini App 里藏了个 Antigravity / 额度直接变两份……右上角点一下就能进 Antigravity / 还能直接指定工作文件夹 / 模型切到 Gemini 4 Neon……两边用量我看过了 / Gemini App 一套 / Antigravity 一套 / 面板是分开算的”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>如果属实，重度用 Neon 的用户可以在同一账号下拿到两个独立配额池，且能在 App 内直接指定工作目录。属于使用技巧类信息，建议自行核对面板计数是否真独立，避免按单一来源做容量规划。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129826914848460832" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">sama：让 dot 去找省钱方式，省下的钱可能超过 Plus 订阅费</h2>
+  <blockquote class="quote"><p>“If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是把 agent 定位成“个人财务审计员”的产品叙事——取消闲置订阅、找可退款项、谈更低费率。对做 agent 的人，可参考的是这类任务对账号访问权限、可撤销操作与人工确认环节的设计要求。</p></div>
+  <div class="item-src">
+    <span class="handle">@sama</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129644484980085159" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Notion 侧再谈“公司本体论”版本化，作为人与 agent 的共享记录系统</h2>
+  <blockquote class="quote"><p>“we keep our company ontology (business + engineering) versioned in notion as the shared system of record for both humans and agents.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>与之前“Notion 当 agent 共享上下文层”的讨论同源，但这里强调的是把业务与工程本体做版本化管理。对多 agent 协作的团队，可借鉴的是“本体/规则进版本控制、任务结果单独归档”的分层做法。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129760335821496624" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">Notion 就新免费工作区区块上限公开回应社区反馈</h2>
+  <blockquote class="quote"><p>“I&#x27;ve been listening to the @NotionHQ community&#x27;s feedback over the past week, especially about the introduction of block limits for new free workspaces. I wrote this post to explain our rationale for these changes, share what I&#x27;ve learned, and outline the path ahead.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>免费额度收紧会直接影响把 Notion 当 agent 记忆/日志库的个人开发者，选型时需把区块上限纳入容量估算。原文只给了说明链接，具体条款需自行核对。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129628727072219382" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">goose 年度社区数据：约 3.3 万次贡献，同比增 75%</h2>
+  <blockquote class="quote"><p>“Our community made ~33K contributions to goose this year, up 75% from last year!”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>可作为开源 agent 工具社区活跃度的横向参照；无技术细节，仅作生态观察。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129715799103271138" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 OpenCLI 那条——它是唯一给出可落地 agent 接入路径（登录态复用 + 命令化 + 结构化输出）的材料。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">OpenCLI：把已登录的网站变成命令行，供 agent 直接读写</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Gemini App 内嵌 Antigravity 入口，额度按两套池子分开计算</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">sama：让 dot 去找省钱方式，省下的钱可能超过 Plus 订阅费</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Notion 侧再谈“公司本体论”版本化，作为人与 agent 的共享记录系统</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">Notion 就新免费工作区区块上限公开回应社区反馈</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">goose 年度社区数据：约 3.3 万次贡献，同比增 75%</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-07 08:05 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
