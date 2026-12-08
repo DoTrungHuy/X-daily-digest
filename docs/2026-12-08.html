@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-08 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-08</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日最值得工程侧注意的是 Grok Build 把 agent 变成&quot;多人协作对象&quot;（Slack/Teams/Linear/Jira/GitHub 里可共同 steer 同一 agent）；另一条硬信号是 Fortra 因&quot;AI 驱动的网络安全事件&quot;吊销全部 Cobalt Strike 授权并关停下载服务器。其余多为促销羊毛与社区讨论，信号偏弱。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>6 条</span><span>40 推文</span><span class="sig sig-weak">信号 弱（材料中高价值技术条目稀少，且大量为营销/羊毛/无关政治内容）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button><button type="button" class="fbtn" data-f="其他">其他</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Grok Build agent 默认&quot;多人协作&quot;：在 Slack/Teams/Linear/Jira/GitHub 里可多人共同 steer 同一 agent</h2>
+  <blockquote class="quote"><p>&quot;Grok Build agents are now multiplayer by default. Tag @Build in Slack, Microsoft Teams, Linear, Jira, or GitHub, and teammates can steer the same agent while it works. It replies right away, posts live progress, and asks the right person for permission in the thread.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是此前&quot;Grok Build agent 按 NSA 后量子清单审计仓库并自动开修复 PR&quot;的后续演进——从单人触发走向团队共享会话。对做 agent 平台的团队有参考价值：把 agent 嵌入既有协作工具、在 thread 内做权限确认（而非私聊式授权），是降低多人并发冲突的一种工程范式。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130018821020987417" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Fortra 因&quot;AI 驱动的网络安全事件&quot;吊销全部 Cobalt Strike 授权，下载服务器自 11/30 起关停</h2>
+  <blockquote class="quote"><p>&quot;Fortra pulled every Cobalt Strike license key after what it calls an &#x27;AI-driven cybersecurity event.&#x27; Download server has been off since Nov 30. No customer data hit, they say. So the red team tool got red teamed, and nobody is saying how yet.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>红队工具供应商自身遭攻击、且被归因为&quot;AI 驱动&quot;，与近期 Perplexity 披露自主 agent 窃取云凭证、Salt Labs 披露 MCP server 一键账号接管属同一风险脉络。对安全工程的含义：供应链与授权分发链路本身就是攻击面，license/下载服务需按高价值资产对待。注意：原文未披露攻击手法，勿过度推断。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130237368980373992" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">Notion 官方给出&quot;让 agent 把 Notion 当共享上下文系统&quot;的可复制提示词</h2>
+  <blockquote class="quote"><p>&quot;Copy/paste this to your agents and they&#x27;ll use Notion as the context system that connects them all.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是此前&quot;把 Notion 当作多 agent 共享上下文层 / agent 的大脑&quot;讨论的落地化版本——从理念变成一段可直接粘贴给 agent 的指令。对多 agent 工程的实际用法：统一读写入口 + 活动归档，减少每个 agent 各自维护记忆的重复成本。注意仍是厂商侧推广口径，缺少独立评测。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130144833054572839" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Notion 联合 OpenAI、Microsoft、NVIDIA 推动&quot;上下文可携带&quot;的开放标准，并开放工作组加入</h2>
+  <blockquote class="quote"><p>&quot;OpenAI, Notion, Microsoft, and Nvidia agree: your context shouldn&#x27;t get locked in one place. It should travel with you.&quot; / &quot;NVIDIA is working with @NotionHQ, @Microsoft, and @OpenAI to build on open standards so teams can reuse that context across the AI tools they choose.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>与&quot;公司本体论版本化&quot;&quot;Notion 作为共享记录系统&quot;是同一方向的新进展——从单产品叙事升级为跨厂商互操作标准 + 公开工作组。对平台/工具开发者：若标准成形，agent 记忆与指令的迁移成本会显著下降，值得关注接口形态。目前仅为意向与工作组招募，无规范文本。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2129995638381400324" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2130002384978141426" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">港大团队开源 Game-Anything：按学习目标自动生成游戏，兼作 agent 训练环境</h2>
+  <blockquote class="quote"><p>&quot;你只要说一句想学啥 它自己设计游戏规则 自己出关卡任务……生成的游戏还能反过来当 AI Agent 的训练环境&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对 agent 方向的价值不在&quot;游戏化学习&quot;，而在&quot;自动生成可交互环境&quot;——若生成环境稳定可复现，可作为 agent 的合成训练/评测环境来源。原文称已上线 16 款游戏、覆盖 10 个学科，但为推广口吻，实际质量与可复现性需自行验证。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130186179190694230" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="其他">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-zinc">其他</span>
+  </div>
+  <h2 class="item-title">一条可复用的 agent 提效提示词：优先脚本化 → 再封装 Skill → 最后才自由探索</h2>
+  <blockquote class="quote"><p>&quot;能写脚本的必须优化成脚本 脚本封装不了的封装成 Skill 只有脚本和 Skill 都封装不了的不确定任务 才让 Agent 自由探索解决方案&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>核心是可操作的工程排序原则——确定性任务用脚本（结果可复现）、半确定任务固化为 Skill、只有真正不确定的才交给自由探索，避免每次都从零摸索烧 token。属社区经验，非实测数据，建议小范围试用后再推广到团队规范。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130204819742998601" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 ITEM1 的 Grok Build multiplayer——它是唯一一条对 agent 平台设计有直接借鉴意义的新增进展。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Grok Build agent 默认&quot;多人协作&quot;：在 Slack/Teams/Linear/Jira/GitHub 里可多人共同 steer 同一 agent</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Fortra 因&quot;AI 驱动的网络安全事件&quot;吊销全部 Cobalt Strike 授权，下载服务器自 11/30 起关停</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">Notion 官方给出&quot;让 agent 把 Notion 当共享上下文系统&quot;的可复制提示词</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Notion 联合 OpenAI、Microsoft、NVIDIA 推动&quot;上下文可携带&quot;的开放标准，并开放工作组加入</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">港大团队开源 Game-Anything：按学习目标自动生成游戏，兼作 agent 训练环境</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">一条可复用的 agent 提效提示词：优先脚本化 → 再封装 Skill → 最后才自由探索</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-08 10:54 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
