@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-09 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-09</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今天最值得工程侧注意的是 OpenAI 用 Codex 参与真实漏洞的跨产品影响面追踪并推动微软修复；其余多为产品/生态动态，硬核技术信号偏弱。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>7 条</span><span>40 推文</span><span class="sig sig-mid">信号 中</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI 用 Codex 追踪 .NET 漏洞在 Exchange/SharePoint 的影响面，微软已修复</h2>
+  <blockquote class="quote"><p>“Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models... we used Codex to trace the flaw through Microsoft Exchange and SharePoint, verified its impact in our lab, and reported our findings to Microsoft.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是“AI 辅助漏洞影响面分析”的可参考流程——发现 → 跨产品追踪 → 实验室验证 → 协调披露；对做安全 agent 的团队，值得关注其把“同一 bug 在不同产品中的可利用性”作为核心难点。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130429982266843333" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">Anthropic 称 Claude 在公开 TESS 数据中发现矮行星候选体，MIT 团队独立验证</h2>
+  <blockquote class="quote"><p>“Claude did not find Planet 9, but within five hours it did find an exceptionally bright candidate in images from a NASA telescope called TESS, then found it again in images going back to 2010. Another telescope then found the object exactly where Claude predicted.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>可作为“agent + 公开数据集做科学筛查”的案例：跨年份影像比对、候选体复现、外部独立验证与合著，链条完整；注意这是单点案例，不代表通用能力。</p></div>
+  <div class="item-src">
+    <span class="handle">@AnthropicAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130380794904317956" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2130380802764746820" target="_blank" rel="noopener">原文2</a><a class="src" href="https://x.com/i/web/status/2130380804639375667" target="_blank" rel="noopener">原文3</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Notion Custom Blocks 进入 alpha：可在 Notion 内直接构建任意 UI，连接身份与数据</h2>
+  <blockquote class="quote"><p>“Custom blocks (and pages and views) expand what is possible to express inside Notion. You can now build any user interface directly inside Notion, connected to your Notion identity and data.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>入口是在页面输入 /custom，可选本地构建或直接在 Notion 内构建；对内部工具/轻应用的“权限与协作内建”是主要卖点，适合评估替代部分内部小工具。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130386623473041812" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2130425787824357777" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">Notion 侧演示 Claude、Grok 与自定义 agent 并排在同一工作区协作</h2>
+  <blockquote class="quote"><p>“Having Claude, Grok, and my custom agents all side by side in the same Notion workspace has been a surprisingly big upgrade to how I work.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>多 agent 共享同一上下文层的具体形态；与已发布过的“Notion 作为 agent 共享上下文”主题相比，本条新增的是多模型并排共存的实操反馈，非新版本。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130450074354450764" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Notion 提出“业务级 vibe coding”：在 Notion 数据库上建应用，权限与协作内建</h2>
+  <blockquote class="quote"><p>“Business-grade vibe coding: Create any app on your Notion databases (or any data connected to Notion). Permissions and collaboration are baked in. Cut your software sprawl.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>定位是减少内部软件蔓延；若你的团队已有大量 Notion 数据，可先评估“数据不搬家、权限沿用”的收益与锁定风险。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130415844417278356" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">levelsio：Nano Banana 3 图像质量明显提升，AI 噪点基本消失</h2>
+  <blockquote class="quote"><p>“Nano Banana 3 is a big leap ahead... GPT especially but AI image models in general have this weird noise about them... Nano Banana 3 doesn&#x27;t have that noise, it&#x27;s clear. The only thing I still see that&#x27;s AI is slightly rubbery plastic skin.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>主观评价，非基准测试；对做图像生成/鉴伪的团队，可作为“伪影特征从噪点转向皮肤质感”的观察线索。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130535941236515160" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">开源工具 fastdup：单 CPU 机器处理 4 亿张图，查重/近重复/错标/低质</h2>
+  <blockquote class="quote"><p>“An open-source tool that finds and deletes duplicate images in a dataset, at scale. fastdup also flags near-duplicates, mislabeled and low-quality images, and handles 400M images on one CPU machine.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>训练数据清洗的实用件，适合在构建视觉数据集或做数据质量审计时先跑一遍去重与异常标记。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2130611935368692043" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 OpenAI 那条 Codex 追踪 .NET 漏洞影响面的帖子。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">OpenAI 用 Codex 追踪 .NET 漏洞在 Exchange/SharePoint 的影响面，微软已修复</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Anthropic 称 Claude 在公开 TESS 数据中发现矮行星候选体，MIT 团队独立验证</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">Notion Custom Blocks 进入 alpha：可在 Notion 内直接构建任意 UI，连接身份与数据</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Notion 侧演示 Claude、Grok 与自定义 agent 并排在同一工作区协作</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">Notion 提出“业务级 vibe coding”：在 Notion 数据库上建应用，权限与协作内建</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">levelsio：Nano Banana 3 图像质量明显提升，AI 噪点基本消失</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">开源工具 fastdup：单 CPU 机器处理 4 亿张图，查重/近重复/错标/低质</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-09 11:17 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
