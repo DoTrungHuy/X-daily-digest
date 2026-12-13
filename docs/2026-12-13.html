@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-13 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-13</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日材料以 GPT-6.3 Astra 的“生成式 3D/视频”民间实测为主，另有两条值得工程侧留意的信号：Astra 因流量激增出现降速、以及两名安全人员流向推动加州 SB 27 的 Encode。整体偏“模型能力演示”，硬工程增量有限。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>7 条</span><span>40 推文</span><span class="sig sig-mid">信号 中（多为演示与观点，缺少可复现的工程细节）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">sama 承认 GPT-6.3 Astra 流量超预期，默认与 fast 档降速，API 不受影响</h2>
+  <blockquote class="quote"><p>“We have legit never seen adoption of a model grow this fast… Speeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans… No issues on the API.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>若你在做延迟敏感的产品，短期内优先走 API 而非订阅档；同时说明“流量峰值不再回落”这一负载形态，容量规划别按旧曲线做。</p></div>
+  <div class="item-src">
+    <span class="handle">@sama</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2131814510151516209" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">levelsio 用 Airbnb 房源照片喂 Astra 6.3，生成可交互的房屋漫游</h2>
+  <blockquote class="quote"><p>“I fed it the photos from the Airbnb listing and the result is actually insane.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是“少量照片 → 可交互 3D 场景”的又一类用法，和此前“代码合成视频”不同点在于输入是真实照片集；做房产/展陈类 demo 可参考其输入组织方式。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2131883492782776766" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">levelsio：Astra 6.3 在 Blender 里直接生成视频</h2>
+  <blockquote class="quote"><p>“Okay shocked, Astra 6.3 literally just generated a video in Blender, absolutely insane”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>若属实，意味着模型能驱动 DCC 工具（Blender）完成建模/动画脚本而非只出像素；对做 3D 资产流水线的团队值得自己复现验证，注意原帖未给步骤。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2131645948422238217" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">sama 演示两段提示词重建泰姬陵内部并生成 72 秒电影级漫游</h2>
+  <blockquote class="quote"><p>“My second prompt was simple. Turn it into a cinematic walkthrough with smooth camera movements… a 72-second journey… complete with an original instrumental score.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>可复用的提示结构是“参考图+平面图 → 重建 → 第二段只描述运镜与配乐”；做建筑/文旅内容时，把“重建”和“导演”拆成两次调用比一次长提示更可控。</p></div>
+  <div class="item-src">
+    <span class="handle">@sama</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2131626694653911166" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">TechCrunch：两名安全人员从 Anthropic、OpenAI 转投 Encode，该组织支持加州 SB 27</h2>
+  <blockquote class="quote"><p>“Two safety people left Anthropic and OpenAI for Encode… Encode backs California SB 27. Only a bill, but it would let the state limit frontier AI compute.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>给供应商清单加一行“若所用模型被限算力/降速，我们的降级路径是什么”；这是合规与容量双视角的检查项，非预测。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132080621669269578" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">ACE Music V1 Flash：文本提示在本机生成整首歌，边生成边流式播放</h2>
+  <blockquote class="quote"><p>“ACE Music V1 Flash turns a text prompt into a whole song on your own laptop, streamed faster than it plays.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>本地推理 + 快于实时的流式生成，适合做低延迟音频原型；对 agent 项目可作为“本地音频工具”接入，避免云端往返。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132089919732670684" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Logfire：面向 Python LLM/agent 应用的请求与 span 追踪，基于 OpenTelemetry，可用 SQL 查询</h2>
+  <blockquote class="quote"><p>“Logfire traces your Python app and lets you query the data with SQL, built on OpenTelemetry.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>agent 调试的常见痛点是“看不见每次调用”，OTel 底座意味着可接现有可观测栈；SQL 查询 trace 对做失败归因比翻日志快。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132030016041165138" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 sama 那条降速说明——它直接影响你今晚要不要把流量切到 API。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">sama 承认 GPT-6.3 Astra 流量超预期，默认与 fast 档降速，API 不受影响</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">levelsio 用 Airbnb 房源照片喂 Astra 6.3，生成可交互的房屋漫游</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">levelsio：Astra 6.3 在 Blender 里直接生成视频</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">sama 演示两段提示词重建泰姬陵内部并生成 72 秒电影级漫游</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">TechCrunch：两名安全人员从 Anthropic、OpenAI 转投 Encode，该组织支持加州 SB 27</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">ACE Music V1 Flash：文本提示在本机生成整首歌，边生成边流式播放</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">Logfire：面向 Python LLM/agent 应用的请求与 span 追踪，基于 OpenTelemetry，可用 SQL 查询</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-13 13:26 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
