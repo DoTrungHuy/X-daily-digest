@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-16 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-16</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">OpenAI 在 ChatGPT 桌面端推出语音/文字驱动的电脑操作功能 Skydive，sama 称“Computer Use 基本被解决”；同日 Anthropic 披露内部 agent 团队规模数据（agent 工时一年涨约 500 倍），以及 Claude 桌面端新增屏幕敏感信息遮蔽模式。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>10 条</span><span>40 推文</span><span class="sig sig-strong">信号 强（OpenAI 产品发布 + Anthropic 内部 agent 数据 + 多个开发者工具更新）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI 发布 Skydive：在 ChatGPT macOS 桌面端用语音/文字直接操作电脑</h2>
+  <blockquote class="quote"><p>“Introducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.” / “It can start working while you&#x27;re still talking, and you can switch between the two any time.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>目前仅 macOS 桌面端，Pro 用户（EEA/英国/瑞士除外）与全球 Business Premium 用户可用，Windows 与受限地区“soon”。对 agent 开发者而言，这是 OpenAI 把 computer-use 从 API 能力做成消费级入口的信号；语音输入可在执行中途切换，值得关注其延迟与中断语义。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132557293476823050" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">sama 评价 Skydive：“Computer Use 基本被解决”，HCI 将改变</h2>
+  <blockquote class="quote"><p>“openai skydive is the most impressive tech demo i&#x27;ve ever seen... i think computers just changed forever.” / “Computer Use is effectively solved. Hard to understand how amazing this effort has been to watch and how mindblowing it&#x27;s been to realize how HCI will change.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>属于立场性表态而非技术论证，但可作为判断 OpenAI 后续把 computer-use 作为主线产品的参考；对做浏览器/桌面 agent 的团队，竞争基线被抬高。</p></div>
+  <div class="item-src">
+    <span class="handle">@sama</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132553126859391464" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Anthropic Institute：内部 agent 工时一年涨约 500 倍，38% 的 agent 以 100+ 团队规模运行</h2>
+  <blockquote class="quote"><p>“Since late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents work in teams of 100 or more.” / “99% of our public internal messages are now written to or by an agent.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是少见的“agent 团队”规模化一手数据，可作为多 agent 编排、任务拆分与 agent 间通信设计的参照；报告同时提到安全与安保影响，值得读原文。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132907661876142081" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Claude 桌面端 Broadcast 模式进入 beta：屏幕上遮蔽邮箱、IP、账单、API key 等敏感信息</h2>
+  <blockquote class="quote"><p>“It hides sensitive details on screen, like emails, IPs, billing, recent logins, and API keys, including ones pasted into chat. It may not catch everything.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>适合录屏演示、直播、远程协作场景；官方明确“可能漏检”，不能当作安全边界，涉及真实凭据时仍需手动脱敏。开关在 Settings → Desktop app。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132911536733602047" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Claude Science 并入 Claude 主应用，独立应用明日对 Pro/Max/Ultra/Team 停止访问</h2>
+  <blockquote class="quote"><p>“Access to Claude Science is moving into Claude... The core features are staying the same, including running jobs on your own clusters, iterative analysis, and reproducible results.” / “Access to the standalone app ends tomorrow for Pro, Max, Ultra, and Team plans (January 8 for Enterprise).”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>科研用户需迁移项目、对话、文件与 project memory；自建集群跑任务、可复现分析等核心能力保留，但入口与工作流会变，依赖独立 app 的脚本/习惯要提前调整。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132915468659052919" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">RSCode：用 Rust 重写的 VS Code，兼容扩展，峰值内存约 199 MiB vs 1153 MiB</h2>
+  <blockquote class="quote"><p>“RSCode is VS Code rebuilt in Rust, using about 199 MiB peak memory versus 1153 MiB, and it starts in 1.9 s to ready.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>面向整天开 VS Code 的开发者，主打低内存与启动速度且“仍能跑你的扩展”；属于早期项目，扩展兼容性与生态完整度需自行验证，不建议直接替换主力环境。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132904025121300709" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Google 发布 Lyria 4 音乐模型：最长 5 分钟 48kHz，支持局部编辑、换风格与歌词翻译保旋律</h2>
+  <blockquote class="quote"><p>“generate and extend songs up to 5 min in 48kHz” / “restyle a track into a new genre... translate lyrics across languages while keeping the melody” / “note: uploading with vocals isn&#x27;t currently supported via the API”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>可通过 Gemini API 与 AI Studio 调用；卖点是“像 Nano Banana 一样做局部编辑而非整曲重生成”，支持上传自己的演唱/ riff /鼓 loop 引导音色。API 暂不支持带人声上传，接入前需注意限制。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132899664890343450" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">OpenAI 发布 Enterprise Signals：前沿企业用 browser/computer use 的比例是普通企业的 7 倍</h2>
+  <blockquote class="quote"><p>“Their teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.” / “At OpenAI, 76% of weekly active users regularly used browser or computer use, compared to 15% at frontier firms and just 2% at typical firms.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>可作为企业内推动 computer-use agent 落地的基准数据；同时说明该能力仍处早期（普通企业仅 2%）。符合条件的 ChatGPT Enterprise 用户可用 Sign in with ChatGPT 查看自家组织对比。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132901997800239446" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-9" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">09</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">疑似 AI 渗透测试 agent 在 Citrix NetScaler 漏洞补丁发布数日内即投入实战</h2>
+  <blockquote class="quote"><p>“Defused Cyber spotted a suspected AI pentest agent hitting the Citrix NetScaler flaw patched last week. It ran the public exploit, then spent six hours on recon and stealing configs. Suspected, sure. Still patched days ago and already in use.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>攻击侧自动化已把“补丁到利用”的窗口压到数天；运维/安全团队应把关键边界设备（NetScaler 等）的补丁 SLA 按小时而非按周计。注意来源为第三方观察，归因“AI agent”仍属推测。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132921269863784562" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-10" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">10</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI 发布“人类理解对 AI 能力的限制”立场文章</h2>
+  <blockquote class="quote"><p>“Preserving human understanding is essential to keeping people in control of technology.” / “Important questions remain, including how to measure gaps in our understanding and when those gaps warrant slowing or pausing development.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>无直接工程产出，但涉及可解释性、人类问责与研究方向的治理框架，是判断 OpenAI 后续模型发布节奏与透明度要求的参考文本。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2132612939320553826" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 Skydive 的发布推文（ITEM1）——它是本轮 computer-use 从 demo 走向桌面入口的关键节点，配合 ITEM2 的 sama 表态一起看更完整。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">OpenAI 发布 Skydive：在 ChatGPT macOS 桌面端用语音/文字直接操作电脑</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">sama 评价 Skydive：“Computer Use 基本被解决”，HCI 将改变</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">Anthropic Institute：内部 agent 工时一年涨约 500 倍，38% 的 agent 以 100+ 团队规模运行</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Claude 桌面端 Broadcast 模式进入 beta：屏幕上遮蔽邮箱、IP、账单、API key 等敏感信息</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">Claude Science 并入 Claude 主应用，独立应用明日对 Pro/Max/Ultra/Team 停止访问</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">RSCode：用 Rust 重写的 VS Code，兼容扩展，峰值内存约 199 MiB vs 1153 MiB</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">Google 发布 Lyria 4 音乐模型：最长 5 分钟 48kHz，支持局部编辑、换风格与歌词翻译保旋律</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">OpenAI 发布 Enterprise Signals：前沿企业用 browser/computer use 的比例是普通企业的 7 倍</span></a><a href="#item-9" class="toc-a"><span class="toc-i">09</span><span class="toc-t">疑似 AI 渗透测试 agent 在 Citrix NetScaler 漏洞补丁发布数日内即投入实战</span></a><a href="#item-10" class="toc-a"><span class="toc-i">10</span><span class="toc-t">OpenAI 发布“人类理解对 AI 能力的限制”立场文章</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-15 19:31 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
