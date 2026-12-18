@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-18 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-18</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日材料中可用的高信号集中在三处：Anthropic 把 Claude 生成的数百条分子生物学猜想公开并配最高 1 亿美元验证资助、OpenAI 首份 Public Benefit Impact Report、以及 xAI 侧 Grok 4.8/4.9/3.6T 的训练与发布节奏；其余多为低信息量或与 CS/agent 无关的推文。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>7 条</span><span>40 推文</span><span class="sig sig-mid">信号 中</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">Anthropic 公开首批数百条 Claude Conjectures，并设最高 1 亿美元资助科学家验证</h2>
+  <blockquote class="quote"><p>&quot;We&#x27;ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology. We&#x27;re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.&quot; / &quot;one remarked they&#x27;d be lucky to come up with a handful of similarly good ideas in a year.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是&quot;模型产出假设 + 外部资金做实验验证&quot;的闭环范式，对做 AI-for-science agent 的团队有参考价值：可复用的是&quot;生成候选 → 公开 → 外部验证 → 反馈&quot;的流程设计，而非模型本身；同时配套了 Inside Anthropic 播客一期。</p></div>
+  <div class="item-src">
+    <span class="handle">@AnthropicAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2133613460378243115" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2133613477864284239" target="_blank" rel="noopener">原文2</a><a class="src" href="https://x.com/i/web/status/2133613684727615524" target="_blank" rel="noopener">原文3</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI 发布首份 Public Benefit Impact Report，按四个目标披露进展</h2>
+  <blockquote class="quote"><p>&quot;We&#x27;re publishing our first Public Benefit Impact Report that shows how we&#x27;re working toward our mission of ensuring AGI benefits all of humanity.&quot; 四个目标为 &quot;Advance the AI frontier for humanity / Broadly distribute AI&#x27;s benefits / Protect people and preserve human control / Grow responsibly&quot;，并称 &quot;We&#x27;re releasing this report annually&quot;。</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>年度化披露意味着后续可做跨年对比；对关注 AI 治理与合规的工程/政策读者，这是可引用的官方口径来源。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2133672576673026071" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">xAI 侧披露 Grok 4.8 / 4.9 / 3.6T 的 RL 与训练排期</h2>
+  <blockquote class="quote"><p>&quot;Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.&quot; / &quot;Grok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9.&quot; / &quot;Grok 3.6T (looped) starts training on Christmas Eve. I would be surprised if it is not frontier competitive.&quot; / &quot;Our C++ stack is driving the model production line well.&quot; 补充：&quot;The 3.6T will train from the beginning with double the context length of the 1.8T and hopefully almost double the unique tokens&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>给出了一条明确的时间线（4.8 下周、4.9 约 3–4 周、3.6T 圣诞夜开训），并透露 3.6T 上下文长度翻倍、unique tokens 近翻倍；可作为模型选型与迁移窗口的参考。注意这是发布方自述，非第三方评测。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2133743338071212488" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2133751013802668205" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Salesforce 首个决策模型 Koa Decisions 登顶 Artificial Analysis Decision Index，得分 81</h2>
+  <blockquote class="quote"><p>&quot;Koa Decisions debuts at #1. Salesforce&#x27;s first decision model just took the top spot on the Artificial Analysis Decision Index—scoring 81 and becoming the first model ever to break 80.&quot; / &quot;Decision models pick the right answer and know how sure they are.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>与已发布过的 NVIDIA Nemotron 3.5 Decision 属同一品类（输出答案 + 置信度），说明&quot;决策模型&quot;正在形成独立评测维度；若你在做需要校准置信度的 agent 路由或审批环节，值得关注该 index 的评分口径。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2133748193573912804" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Salesforce / Slack 在公网端点铺开混合后量子加密，称 ML-KEM 合规约 93%</h2>
+  <blockquote class="quote"><p>&quot;@Salesforce &amp; @SlackHQ are rapidly deploying hybrid post-quantum encryption across our public endpoints (~93% ML-KEM already compliant) and building true crypto-agility designed to get stronger every time standards evolve.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>给出一个可对标的迁移进度数字（~93% ML-KEM）和&quot;crypto-agility&quot;设计取向；对需要规划 TLS/密钥交换后量子迁移的团队是可引用的公开案例。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2133751107151335799" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">OpenAI 的 dots 助手扩展到 Apple Watch，并接入 iPhone 的 Reminders / Home / Contacts / Alarms</h2>
+  <blockquote class="quote"><p>&quot;dots are now rolling out on Apple Watch&quot; / &quot;Now, your dot and ChatGPT can connect to apps on your iPhone, starting with Reminders, Home, Contacts, and Alarms.&quot; / &quot;Add it to your menu bar by going to your dot&#x27;s profile &gt; Customize &gt; Menu bar.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是把助手从对话界面推进到系统级 app 动作（提醒、家居、联系人、闹钟）的一步，对做端侧 agent 工具调用与权限边界设计的开发者有参考意义；Mac 端新增菜单栏入口。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2133750211990425714" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2133750214498587071" target="_blank" rel="noopener">原文2</a><a class="src" href="https://x.com/i/web/status/2133750215706571160" target="_blank" rel="noopener">原文3</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">开源桌面 Git 客户端：图形化审阅改动、管理提交/分支/合并</h2>
+  <blockquote class="quote"><p>&quot;An open-source desktop Git client for reviewing changes and managing commits, branches, and merges without the command line.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>面向不想用命令行的代码审阅场景；推文未给出仓库名与平台支持细节，需点开链接确认许可证与维护活跃度。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2133761677464309845" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 Anthropic 的 Claude Conjectures（ITEM1）——它是本批材料里唯一带明确资金与验证机制的新增信息。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Anthropic 公开首批数百条 Claude Conjectures，并设最高 1 亿美元资助科学家验证</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">OpenAI 发布首份 Public Benefit Impact Report，按四个目标披露进展</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">xAI 侧披露 Grok 4.8 / 4.9 / 3.6T 的 RL 与训练排期</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Salesforce 首个决策模型 Koa Decisions 登顶 Artificial Analysis Decision Index，得分 81</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">Salesforce / Slack 在公网端点铺开混合后量子加密，称 ML-KEM 合规约 93%</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">OpenAI 的 dots 助手扩展到 Apple Watch，并接入 iPhone 的 Reminders / Home / Contacts / Alarms</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">开源桌面 Git 客户端：图形化审阅改动、管理提交/分支/合并</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-18 05:19 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
