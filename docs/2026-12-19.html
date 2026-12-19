@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-19 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-19</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日主线是&quot;模型能力向硬件与语音交互两端延伸&quot;：OpenAI 公布与 Etched 合作、模型在 28 小时内为新芯片架构从零写出并优化 MLA kernel；同时 GPT-Live-1.2 把实时视频与屏幕共享带进 ChatGPT/Codex 语音。Anthropic 更新可证明推理原型 FlashProve，Google 的 Gemini Helium 则开始全球铺开并进入 Perplexity。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>10 条</span><span>40 推文</span><span class="sig sig-mid">信号 中</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="其他">其他</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI × Etched：模型 28 小时从零写出 Kimi-K3 MLA kernel，达性能上限 97%</h2>
+  <blockquote class="quote"><p>&quot;Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是&quot;AI 加速新硬件适配&quot;的可复现信号——训练数据外的自定义芯片架构上，agent 能完成 kernel 编写+调优闭环。对做编译器/kernel/推理栈的团队，值得关注其方法论（基准、搜索、验证）而非只看数字。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134053666172940345" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">GPT-Live-1.2 上线：语音模型同时听/说/看，支持实时视频与手机屏幕共享</h2>
+  <blockquote class="quote"><p>&quot;A voice model that can listen, speak, and see—all at the same time... Live video to talk about what you&#x27;re seeing... Screen sharing to show what&#x27;s happening on your phone... 15 new voices&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>Plus/Pro/Business/Enterprise 默认语音模型切换为 GPT-Live-1.2，Free/Go 为 Quip 版；开发者可在 API 中使用全双工视频。对做语音 agent 的团队，这是&quot;多模态实时输入&quot;从 demo 走向默认档的节点，需重新评估延迟/带宽预算。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2133960979360985268" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">Anthropic 更新 FlashProve：可证明推理原型效率提升至 30 倍，支持证明&quot;已施加安全措施&quot;并隐藏模型架构</h2>
+  <blockquote class="quote"><p>&quot;We&#x27;ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it is. It&#x27;s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是&quot;可验证推理&quot;方向的新版本进展（非首次发布）：效率 30x、可证明 safeguards 已生效、架构保密。对做模型托管/合规审计/推理服务的团队，是值得跟踪的开源原型。</p></div>
+  <div class="item-src">
+    <span class="handle">@AnthropicAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2133985631860846733" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Gemini Helium 全球铺开，并进入 Perplexity 模型选择器</h2>
+  <blockquote class="quote"><p>&quot;Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection...&quot; / &quot;Gemini Helium is now live on Perplexity. On our Frontier Knowledge Work benchmark, it scores 43% higher at Extra High reasoning (23.3% vs. 16.3%) at 32% lower cost than Claude Opus 5.5.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>Google 官方确认 Helium 通过 Auto 模型选择全球上线（AI Plus/Pro/Ultra 可在模型菜单选）；Perplexity 侧给出自测基准与成本对比（第三方数据，需自行验证）。对选型团队，这是新的&quot;高推理档 + 低成本&quot;候选。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134104112803488137" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2134086822766759970" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI 发布&quot;人类对 AI 辅助研究的监督&quot;早期发现</h2>
+  <blockquote class="quote"><p>&quot;Even today, it&#x27;s not always easy for researchers to determine what choices Codex made. We&#x27;re sharing early findings on human oversight of AI-assisted research at OpenAI, drawing on internal usage and interviews with researchers and program managers.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是此前&quot;人类理解对 AI 能力的限制&quot;立场文章的后续实证补充：研究 agent 如何影响研究设计决策、如何度量人对 Codex 会话的理解。对使用 coding agent 做研究的团队，提供了&quot;可解释性/可审计性&quot;的度量思路。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134016302587035725" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Skydive 登陆 ChatGPT Windows 桌面端，Plus/Business Standard 限时免费每周 1 小时</h2>
+  <blockquote class="quote"><p>&quot;Skydive into the ChatGPT desktop app for Windows. And a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是 Skydive 从 macOS 扩展到 Windows 的新进展，并给出明确的免费试用窗口（至 1 月 2 日）。想评估 computer-use 类桌面 agent 的团队可低成本实测。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134029835479499198" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Perplexity Computer 在 Slack 内运行：官方称 30 天完成约 1.05 亿美元工作量</h2>
+  <blockquote class="quote"><p>&quot;$105M of work in 30 days. @perplexity_ai took Computer from idea to production in six weeks... Because Slack is multiplayer, it works right in the channel — like 10 extra teammates. Connected to @Salesforce, GitHub + 400 apps.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>把 agent 放进多人协作频道（而非单人聊天框）是当前 agent 产品化的一个明确方向；&quot;$105M 工作量&quot;为厂商自报口径，仅作参考。对做内部 agent 平台的团队，可关注其权限、审计与多人并发交互设计。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134086532839641264" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">美国仅 6% 家庭为 AI 付费，但每百户月支出从 1 月的 67 美元升至 178 美元</h2>
+  <blockquote class="quote"><p>&quot;Only 6% of US households are paying for AI. Spend per 100 households is $178 per month, up from $67 in January.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>付费渗透率低但单户支出快速上升，说明当前 AI 消费收入高度集中在少数重度用户。对做 C 端 AI 产品的团队，是定价与留存策略的参考数据（来源为图表周报，口径需核对）。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2133993223169380440" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-9" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">09</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">levelsio：SaaS 收入下滑与 Google 搜索转向 AI 答案的时间点吻合</h2>
+  <blockquote class="quote"><p>&quot;The SaaS revenue drops do coincide with Google&#x27;s algo update that prefers to give AI answers where Gemini can answer or do (!) something for users instead of showing the search results with people&#x27;s apps/sites/saas... Which kinda confirms the cannibalizing of SaaS by AI, just that it&#x27;s Google doing it via Google Search taking traffic away from results and redirecting it to itself&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是个人观察而非受控研究，但指向一个具体机制：搜索流量被 AI 答案截流，独立 SaaS 的分发渠道被压缩。对依赖 SEO 获客的独立开发者，值得检查自己的流量结构变化。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2133913942204219679" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-10" data-cat="其他">
+  <div class="item-meta">
+    <span class="item-idx">10</span>
+    <span class="tag tag-zinc">其他</span>
+  </div>
+  <h2 class="item-title">一条长帖：某研究者自述 Claude 在密码学/数论相关 Lean 形式化上触发内部安全限制</h2>
+  <blockquote class="quote"><p>&quot;Claude has had robust internal and external safeguards on cryptography and related math for several weeks now... once the formalization was ready and it was time to clean up the Lean, Claude would force a halt if various made-up rules were not satisfied, which was extremely frustrating.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>作者自述（非官方声明）称在涉及密码学与数论的形式化任务上，模型会因安全限制中断，最终改用较弱模型以程序化方式产出 Lean，并承认质量不佳。对用 LLM 做形式化/数学证明的团队，这是&quot;安全策略与科研可用性冲突&quot;的一手案例，值得关注其后续澄清。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134034224642773475" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 OpenAI × Etched 的 MLA kernel——它是&quot;AI 直接为新硬件写并调优 kernel&quot;目前最具体的公开案例。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">OpenAI × Etched：模型 28 小时从零写出 Kimi-K3 MLA kernel，达性能上限 97%</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">GPT-Live-1.2 上线：语音模型同时听/说/看，支持实时视频与手机屏幕共享</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">Anthropic 更新 FlashProve：可证明推理原型效率提升至 30 倍，支持证明&quot;已施加安全措施&quot;并隐藏模型架构</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Gemini Helium 全球铺开，并进入 Perplexity 模型选择器</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">OpenAI 发布&quot;人类对 AI 辅助研究的监督&quot;早期发现</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">Skydive 登陆 ChatGPT Windows 桌面端，Plus/Business Standard 限时免费每周 1 小时</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">Perplexity Computer 在 Slack 内运行：官方称 30 天完成约 1.05 亿美元工作量</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">美国仅 6% 家庭为 AI 付费，但每百户月支出从 1 月的 67 美元升至 178 美元</span></a><a href="#item-9" class="toc-a"><span class="toc-i">09</span><span class="toc-t">levelsio：SaaS 收入下滑与 Google 搜索转向 AI 答案的时间点吻合</span></a><a href="#item-10" class="toc-a"><span class="toc-i">10</span><span class="toc-t">一条长帖：某研究者自述 Claude 在密码学/数论相关 Lean 形式化上触发内部安全限制</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-19 05:08 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
