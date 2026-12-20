@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-20 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-20</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日可用的高信号材料不多：一条是 Skydive 登陆 Windows 并给 Plus 用户假期开放（macOS 版的后续进展），一条是 Claude 桌面端 streamer mode 上线（Broadcast 遮蔽模式的后续），其余多为 Grok Bot 使用额度/邀请机制、创作者收入与泛科技讨论，对 CS/agent 开发者的直接价值有限。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>7 条</span><span>40 推文</span><span class="sig sig-weak">信号 弱</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="其他">其他</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Skydive 登陆 Windows，Plus 用户假期期间获得部分访问权限（macOS 版后续进展）</h2>
+  <blockquote class="quote"><p>“Skydive for Windows. And some access for Plus users over the holidays!”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>此前 Skydive 仅在 ChatGPT macOS 桌面端可用，本次扩展到 Windows 并在假期向 Plus 开放部分额度；若你在做桌面端 computer-use / 语音操作电脑类产品，这是观察其跨平台落地节奏与免费额度策略的一个节点。未披露具体额度与功能差异。</p></div>
+  <div class="item-src">
+    <span class="handle">@sama</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134404866571399541" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Claude 桌面端 streamer mode 正式上线（Broadcast 遮蔽模式后续）</h2>
+  <blockquote class="quote"><p>“streamer mode is live! though we&#x27;ve found that it&#x27;s actually quite hard to get the model to output sensitive information at all so you may not see much of an effect. I think there&#x27;s more we could do with the sidebar in streamer mode, but it&#x27;s quite unclear what to hide”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>从 beta 转为正式可用；作者自述两点值得注意——模型本身已很少输出敏感信息，因此遮蔽效果可能不明显；侧边栏该隐藏什么仍未定论。做直播/录屏场景的 agent 产品可参考其&quot;先遮蔽、再评估实际收益&quot;的取舍。</p></div>
+  <div class="item-src">
+    <span class="handle">@sama</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134383291226787907" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Grok Bot 使用额度原则：要么收入打平，要么允许用数据训练</h2>
+  <blockquote class="quote"><p>“Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data. Both losing money AND not being able to train to make Grok better is obviously unsustainable.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>一条明确的商业/数据政策表态——把&quot;付费&quot;与&quot;数据授权&quot;设为二选一。对做 agent 订阅产品的团队，这是当前消费级 agent 定价与数据换额度模式的公开样本。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134430783687499789" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Grok Bot 邀请返额度：每成功邀请得 25 美元用量，每月最多 20 人（仅美国）</h2>
+  <blockquote class="quote"><p>“Invite your friends to try Grok Bot / They get 2 weeks of free access / You earn $25 in usage credits per qualifying referral / Invite up to 20 friends every month … Currently available in the US only”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>与上一条额度政策配套的增长手段，上限约 500 美元/月用量。可作为消费级 agent 拉新成本与留存设计的参考数据点。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134437135365390393" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Notion 插件接入 ChatGPT：可在对话中引用并编辑营销文档</h2>
+  <blockquote class="quote"><p>“You can now reference and edit your marketing docs right in ChatGPT using the Notion plugin. All your team&#x27;s context, ready where you need it.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>第三方 SaaS 以插件形式把团队上下文接进 ChatGPT 的又一例；做 agent 工具集成时，可关注其&quot;读+写&quot;权限边界如何呈现给用户。未披露技术细节。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134049071451283868" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="其他">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-zinc">其他</span>
+  </div>
+  <h2 class="item-title">GitHub Podcast：为开源权重模型做&quot;模型修复层&quot;，主张实时纠偏优于昂贵微调</h2>
+  <blockquote class="quote"><p>“Training an AI model is like teaching a sibling to drive. Agree or disagree? @MrAhmadAwais sat down with us … to talk about building a model repair layer for open-weight models, and explaining why real-time nudges beat expensive fine-tuning.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对开源权重模型做运行时纠偏（nudge）而非微调的思路，与当前 agent 侧&quot;运行时护栏/修复层&quot;方向一致；播客形式，无具体指标。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134426877485895700" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">levelsio 披露 X 平台月收入约 2 万美元，含内容与活动赞助后约 4.1 万美元</h2>
+  <blockquote class="quote"><p>“💰My pure @X revenue is ~$20,000 this month … $7,506 + $5,997 X ad rev share … $1,215 X subs revenue … $5,000 X video kickstart bonus = $19,718” / “With content and event sponsorships, that adds up to $41,000/mo which is a new record too for content”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>独立开发者的平台分成结构样本（广告分成 + 订阅 + 视频激励奖金），其中&quot;30 天发 15 条视频得 5K 奖金&quot;是明确的平台激励规则。对以内容获客的开发者有参考价值。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134363043991822489" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 sama 的 Skydive for Windows（ITEM1）——它是唯一带明确产品进展与额度变化的条目。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Skydive 登陆 Windows，Plus 用户假期期间获得部分访问权限（macOS 版后续进展）</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Claude 桌面端 streamer mode 正式上线（Broadcast 遮蔽模式后续）</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">Grok Bot 使用额度原则：要么收入打平，要么允许用数据训练</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Grok Bot 邀请返额度：每成功邀请得 25 美元用量，每月最多 20 人（仅美国）</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">Notion 插件接入 ChatGPT：可在对话中引用并编辑营销文档</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">GitHub Podcast：为开源权重模型做&quot;模型修复层&quot;，主张实时纠偏优于昂贵微调</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">levelsio 披露 X 平台月收入约 2 万美元，含内容与活动赞助后约 4.1 万美元</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-20 04:57 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
