@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-21 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-21</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日材料以工具生态的&quot;迁移与互操作&quot;为主线：Gemini 开放从其他 AI 应用导入聊天记录与记忆，Perplexity 支持从 Claude Code / Codex 导入项目与连接器，GitHub Copilot 推出云端沙箱让 agent 在合盖后继续跑；同时出现一份可直接落地的 AI agent 开发规约与验收清单，以及 Dagger、MiniMax Code 等开源工程工具。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>8 条</span><span>40 推文</span><span class="sig sig-mid">信号 中（多为产品功能与工程实践，缺少重大模型发布或基准突破）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="其他">其他</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Gemini 支持从其他 AI 应用导入聊天记录与记忆（最高 5 GB zip）</h2>
+  <blockquote class="quote"><p>&quot;Moving to Gemini? You can bring your memories and chat history from another AI app with you... 1. Request a data export from your other AI app (usually under Data controls or Privacy)... 2. In Gemini, go to Settings → Import memory to Gemini and tap &#x27;Add&#x27; under Import Chats 3. Upload the .zip (up to 5 GB)&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>跨厂商迁移路径首次被产品化，导出→上传两步即可；对做多模型切换或评估迁移成本的团队，这是可实测的入口，也意味着&quot;记忆资产&quot;开始成为平台锁定点。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134855153945903390" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Perplexity 支持从 Claude Code 与 Codex 导入项目、skills 和 connectors</h2>
+  <blockquote class="quote"><p>&quot;Import your projects, skills, and connectors from Claude Code and Codex into Perplexity.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>coding agent 的配置资产（项目上下文、技能、MCP 连接器）开始可跨平台搬运，降低切换成本；值得关注其导入格式是否成为事实标准。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134758004881031382" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">GitHub Copilot 云端沙箱：合上笔记本后 agent 继续构建，含终端、computer use 与端口转发</h2>
+  <blockquote class="quote"><p>&quot;You can close your laptop and Copilot will keep building. Find out how Copilot cloud sandboxes give you a terminal, computer use, and port forwarding, so you can test your agent&#x27;s work from anywhere, even your phone.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>把 agent 执行环境从本地迁到云端沙箱，解决长任务断连与本地环境污染问题；端口转发 + 手机端验收是远程 review 工作流的关键拼图。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134768431610130776" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Dagger：在容器里自动化 build / test / ship 的开源引擎，本地与 CI 跑同一套工作流</h2>
+  <blockquote class="quote"><p>&quot;An open-source engine for automating build, test and ship steps in containers. Dagger runs the same container-based workflow on your laptop and in CI, with typed artifacts and built-in tracing.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>typed artifacts + 内置 tracing 直击&quot;本地能跑 CI 不能跑&quot;的老问题；对需要给 agent 提供可复现构建/测试环境的团队，是比自建脚本更可控的底座。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134884827140874537" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">MiniMax Code：开源 coding agent，带终端 UI、headless CI runner、SDK 与 ACP server</h2>
+  <blockquote class="quote"><p>&quot;MiniMax Code is an open-source coding agent with a terminal UI, headless CI runner, SDKs, and an ACP server for editors.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>同时提供交互式 TUI 与 headless CI 两种形态，说明 coding agent 正从&quot;聊天框&quot;走向&quot;可嵌入流水线的组件&quot;；ACP server 意味着可被编辑器直接挂载，适合做自研 agent 的参考实现。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134839275967623330" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="其他">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-zinc">其他</span>
+  </div>
+  <h2 class="item-title">一份可直接套用的《AI Agent 与 AI 应用通用开发规约与验收清单》</h2>
+  <blockquote class="quote"><p>&quot;确定性的事交给代码。格式检查、字段校验、计算、权限判断、路由、状态转换和重复任务去重由程序规则处理；模型主要负责语义理解、归纳、分类和自然语言生成。&quot; / &quot;按风险设置权限。工具只获得完成任务所需的最低权限……发送消息、提交记录、发布内容、付款、删除或更改权限等重要外部动作，必须由人审核并确认。&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>覆盖目标定义、10 条开发原则、流程、测试验收清单与完成标准，且预留&quot;项目专属信息&quot;填空区；可直接作为团队 agent 项目的 PR review 与上线 checklist，尤其&quot;错误沉淀为测试&quot;&quot;不以 Token 数作为成效指标&quot;两条值得抄进规范。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134885797988061681" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">长访谈：Claude Code 负责人 Boris Cherny 与 Claude 平台工程负责人 Katelyn Lesse 谈工程实践</h2>
+  <blockquote class="quote"><p>&quot;Claude writes 100% of Claude Code&quot; / 时间轴含 &quot;Strategies of working with Claude&quot;、&quot;10x to 100x programming productivity gains&quot;、&quot;Multi-agent AI systems&quot;、&quot;The Bitter Lesson&quot;、&quot;Harness engineering&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>访谈把&quot;harness engineering&quot;、多 agent 系统与 Bitter Lesson 放在同一框架下讨论，适合作为 agent 工程方法论的对照材料；&quot;Claude 写 100% 的 Claude Code&quot;是值得核实的强主张。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134763065577017570" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">sama：数学仓库做了&quot;千禧年更新&quot;，并给出 BSD 猜想相关链接</h2>
+  <blockquote class="quote"><p>&quot;We made a millennial update to our math repo.&quot; / &quot;The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>无（信息量有限，仅记录关注账号动向；具体仓库内容需点开链接确认）</p></div>
+  <div class="item-src">
+    <span class="handle">@sama</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2134458685774876774" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点第 6 条那份 AI agent 开发规约与验收清单——它是唯一能立刻改变你团队交付质量的材料。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Gemini 支持从其他 AI 应用导入聊天记录与记忆（最高 5 GB zip）</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Perplexity 支持从 Claude Code 与 Codex 导入项目、skills 和 connectors</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">GitHub Copilot 云端沙箱：合上笔记本后 agent 继续构建，含终端、computer use 与端口转发</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Dagger：在容器里自动化 build / test / ship 的开源引擎，本地与 CI 跑同一套工作流</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">MiniMax Code：开源 coding agent，带终端 UI、headless CI runner、SDK 与 ACP server</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">一份可直接套用的《AI Agent 与 AI 应用通用开发规约与验收清单》</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">长访谈：Claude Code 负责人 Boris Cherny 与 Claude 平台工程负责人 Katelyn Lesse 谈工程实践</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">sama：数学仓库做了&quot;千禧年更新&quot;，并给出 BSD 猜想相关链接</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-21 05:37 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
