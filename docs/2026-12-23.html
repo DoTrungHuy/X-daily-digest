@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-23 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-23</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今天最值得看的是两条“工程化”进展：NVIDIA 开源了在隔离虚拟机里跑 agent 并全程录制审计的工具包 NOCA；Git 2.98 针对大仓库 push 与 alternates 共享对象做了性能优化。另有 OpenAI 把“安全 case”设为推理类研究岗位的硬性前置条件，以及 Claude Opus 5.6 / Sonnet 5.6 发布。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>10 条</span><span>40 推文</span><span class="sig sig-mid">信号 中</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="中国相关">中国相关</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button><button type="button" class="fbtn" data-f="其他">其他</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">NVIDIA 开源 NOCA：在隔离虚拟机里跑 agent，并录制每一步动作与工具审批</h2>
+  <blockquote class="quote"><p>“An open-source toolkit for running AI agents on isolated virtual machines, then reviewing what they did. NVIDIA&#x27;s NOCA runs agents across several desktops at once and records every action and tool approval for inspection.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>给 agent 做沙箱隔离 + 可审计回放，是当前 agent 工程里最缺的一环；多桌面并行 + 动作/审批日志，可直接用于内部 agent 评测与事故复盘。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135612887557439518" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Git 2.98 发布：大仓库 push 加速，alternates 共享对象性能改进，并为 Git 3.0 铺路</h2>
+  <blockquote class="quote"><p>“Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>monorepo 与 CI 里用 alternates 做对象共享的团队值得升级；push 路径变快对高频提交的 agent 自动化工作流收益直接。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135563551267815872" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI：所有涉及推理的研究岗位必须配备“已批准的安全 case”，并公开一份脱敏样本</h2>
+  <blockquote class="quote"><p>“Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>把“安全论证”做成训练/推理的前置审批物，是可借鉴的流程设计；附带的脱敏安全 case 可作为写内部风险文档的模板参考。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135455971493441626" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">Claude Opus 5.6 与 Sonnet 5.6 发布</h2>
+  <blockquote class="quote"><p>“Claude Opus 5.6 and Sonnet 5.6 are here:”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>材料中仅给出发布公告，无具体能力/价格细节，需看官方页面再决定是否切换；对依赖 Claude 的 agent 流水线属于版本变更信号。</p></div>
+  <div class="item-src">
+    <span class="handle">@AnthropicAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135097431272693850" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI 用 GPT-Ada 两周做出两款游戏，并开放 Voyager 首轮工作室报名</h2>
+  <blockquote class="quote"><p>“In just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program. Faster prototyping allows developers to have more time to explore their creative ideas in parallel.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是 Voyager 计划从“模型能力”走向“具体产出物”的后续进展（此前已报道过计划本身）；对做游戏/交互内容原型的团队，可关注其概念图→3D 角色→动作微调的流程。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135495906405532006" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">ChatGPT for Financial Services 升级：接入 GPT-6.3 Astra 的金融推理，新增 Company Screeners 与两个数据集</h2>
+  <blockquote class="quote"><p>“With Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate more investment opportunities in greater depth.” / “We&#x27;ve added two new datasets… LSEG I/B/E/S consensus estimates… Grata Intelligence”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>Excel/Word/PowerPoint 插件共享 ChatGPT 历史，是“跨应用上下文延续”的一个落地样例，值得做办公类 agent 集成时参考。</p></div>
+  <div class="item-src">
+    <span class="handle">@OpenAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135466129850249397" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">Anthropic 更新“AI 如何改变内部研究”的数据，并重申自我改进限速目标</h2>
+  <blockquote class="quote"><p>“Our aim is to keep AI from improving itself faster than humans can understand and control it. That requires careful measurement and public transparency, so we&#x27;re also publishing updated data on how AI is changing research at Anthropic.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是此前“AI 自我改进限速试点”的后续数据更新，属于可跟踪的透明度指标；对关注 AI 研发流程治理的团队有参考价值。</p></div>
+  <div class="item-src">
+    <span class="handle">@AnthropicAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135163826941436372" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="中国相关">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-rose">中国相关</span>
+  </div>
+  <h2 class="item-title">一位游戏工作室从业者：中国游戏公司在大规模消耗 Astra 6.3 token，算力规模超出预期</h2>
+  <blockquote class="quote"><p>“the rest are Chinese - who… are slamming tokens… on Astra 6.3 at a rate where their last 7 days outnumber the total # of tokens spent by Western studios this entire calendar year.” / “one gaming company possess more GPU compute than all but 2 of United State&#x27;s frontier labs”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>属个人观察、未经核实，但可作为“游戏/交互娱乐成为 token 消耗大户”的信号；对做 agent 成本模型的人，值得留意推理需求向内容生产侧转移。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135181517861081279" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-9" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">09</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">sama：AI 可以让互联网比今天安全得多，希望与密码学社区合作</h2>
+  <blockquote class="quote"><p>“AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>无具体技术细节，仅方向性表态；对安全/密码学方向的人是一个可关注的合作信号。</p></div>
+  <div class="item-src">
+    <span class="handle">@sama</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135179055028662577" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-10" data-cat="其他">
+  <div class="item-meta">
+    <span class="item-idx">10</span>
+    <span class="tag tag-zinc">其他</span>
+  </div>
+  <h2 class="item-title">Anthropic 客座文章：与 Claude 一起在理论、计算与实验设计上寻找轴子（暗物质候选）</h2>
+  <blockquote class="quote"><p>“In this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.”</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>可作为“AI 参与完整科研闭环（理论→计算→实验设计）”的案例阅读，而非单点代码辅助。</p></div>
+  <div class="item-src">
+    <span class="handle">@AnthropicAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135433803820892562" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 NVIDIA NOCA——隔离 VM + 全程动作与审批录制，是当下 agent 工程最实用的基础设施之一。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">NVIDIA 开源 NOCA：在隔离虚拟机里跑 agent，并录制每一步动作与工具审批</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Git 2.98 发布：大仓库 push 加速，alternates 共享对象性能改进，并为 Git 3.0 铺路</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">OpenAI：所有涉及推理的研究岗位必须配备“已批准的安全 case”，并公开一份脱敏样本</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Claude Opus 5.6 与 Sonnet 5.6 发布</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">OpenAI 用 GPT-Ada 两周做出两款游戏，并开放 Voyager 首轮工作室报名</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">ChatGPT for Financial Services 升级：接入 GPT-6.3 Astra 的金融推理，新增 Company Screeners 与两个数据集</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">Anthropic 更新“AI 如何改变内部研究”的数据，并重申自我改进限速目标</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">一位游戏工作室从业者：中国游戏公司在大规模消耗 Astra 6.3 token，算力规模超出预期</span></a><a href="#item-9" class="toc-a"><span class="toc-i">09</span><span class="toc-t">sama：AI 可以让互联网比今天安全得多，希望与密码学社区合作</span></a><a href="#item-10" class="toc-a"><span class="toc-i">10</span><span class="toc-t">Anthropic 客座文章：与 Claude 一起在理论、计算与实验设计上寻找轴子（暗物质候选）</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-23 05:58 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
