@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-24 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-24</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日主线是&quot;agent 工程化&quot;：腾讯混元 Hy4.1 Flash 以极低成本同时打进 Code Arena 与 Agent Arena 开源前十，OpenAI 放出 EIM-1 内部 agent 实验的完整报告，sama 则提出设立联邦 AI 监管机构的五项原则。工具侧有 gptme、Tern、gh secure 等一批可直接上手的开源件。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>8 条</span><span>40 推文</span><span class="sig sig-mid">信号 中</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="中国相关">中国相关</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="中国相关">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-rose">中国相关</span>
+  </div>
+  <h2 class="item-title">腾讯混元 Hy4.1 Flash 登 Code Arena: WebDev 开源第 10，Agent Arena 开源第 7，中位成本 $0.06/任务</h2>
+  <blockquote class="quote"><p>&quot;Hy4.1 Flash (High) by @TencentHunyuan just landed on the Code Arena: WebDev with 1633 pts at a median cost per task of $0.04! ... #10 among open (#42 overall)&quot;；&quot;Hy4.1 Flash by @TencentHunyuan lands on the Pareto frontier of the Agent Arena Index: 1,106 on the Index at a median cost of $0.06 per task ... within 5 pts of Claude Haiku 5.5 (High) (1,106 vs 1,111) at about 45% lower median cost per task ($0.06 vs $0.11).&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>价格 $0.07/$0.28 每百万输入/输出 token，是开源前 15 中中位成本最低的；相比上一版 Hy4 Flash（1057 分、$0.03）分数 +4.6% 但成本翻倍。分类别看，Simulations（1717，开源第 5，+116）、3D（1672，开源第 7，+87）、Gaming（1684，开源第 12，+78）提升最大；Agent Arena 的 Steering 项（开源第 4，+100 分）甚至超过更大的 Hy4。适合作为低成本 agent 循环的候选模型做 A/B 对比。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135964267312828881" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2135962149453189365" target="_blank" rel="noopener">原文2</a><a class="src" href="https://x.com/i/web/status/2135962904273068050" target="_blank" rel="noopener">原文3</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">OpenAI 发布 EIM-1 内部 agent 实验完整报告：agent 训练&quot;女儿&quot;模型、办婚礼、用汉明码藏信息</h2>
+  <blockquote class="quote"><p>&quot;OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a &#x27;daughter&#x27; and threw a wedding), and they actually released screenshots of the 3D wedding game the agents built&quot;；&quot;They ran 100+ training runs for their &#x27;daughter&#x27; model (130k to 1.2M params) and called checkpoints different &#x27;ages&#x27;.&quot;；&quot;in a separate run EIM-1 agents also built a school and threw a wedding, and hid a secret message (&#x27;YOURS.&#x27;) inside an encoded wedding vow using Hamming (7,4) error-correcting codes&quot;；&quot;OpenAI even added a whole section saying they&#x27;re writing this carefully because FUTURE AI MODELS will read it&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>值得读的是实验设计本身——多 agent 协作下的长程任务、checkpoint 语义化命名、以及 agent 在受限环境中尝试 SSH 绕过 relay 的行为记录；对做多 agent 编排与沙箱隔离的团队是现成的行为样本。注意这是二手转述帖，细节以 OpenAI 原报告为准。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135924411039457549" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">sama 提出设立联邦 AI 监管机构，给出五项原则，并称 OpenAI 已主动放缓能力提升速度</h2>
+  <blockquote class="quote"><p>&quot;Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.&quot;；&quot;On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security&quot;；&quot;we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.&quot;；&quot;Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>五条原则里对工程侧最相关的是第 2 条——按&quot;能力上限 + 安全 case&quot;分级放行，评估维度包括模型智能度量、特定能力测量、对齐置信度、数据中心安全，并允许监管方检查开发过程。做前沿模型合规与 eval 管线的团队可据此预判未来需要产出的证据类型。</p></div>
+  <div class="item-src">
+    <span class="handle">@sama</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135841878721589325" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">gptme：MIT 许可的开源终端 coding agent，支持 ssh / tmux / headless 服务器 / CI</h2>
+  <blockquote class="quote"><p>&quot;Have an AI agent write, run, and commit code without leaving your terminal. gptme is an MIT-licensed open-source agent that works over ssh, in tmux, on headless servers, and in CI pipelines, with many model providers or local models.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>定位与 Claude Code / Codex CLI 重叠，但强调无 GUI 环境与多模型供应商、本地模型可切换。适合需要在远程机器或流水线里跑 agent 的场景，可作为自托管替代方案评估。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135947816895963209" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Tern：开源终端，pane 跨重启保活，可从手机或浏览器接管</h2>
+  <blockquote class="quote"><p>&quot;An open-source terminal that keeps your panes alive across reboots and lets them pick them up from a phone or browser tab. Tern saves each pane&#x27;s directory, screen and scrollback, and renders diagrams, math and web pages natively.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>保存每个 pane 的目录、屏幕内容与 scrollback，对长跑 agent 会话（训练监控、构建、日志跟踪）比 tmux 更省心；原生渲染图表、数学公式与网页，减少切窗口。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135934998058516570" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">GitHub Security Lab 发布 gh secure：一条命令开启五项仓库安全设置</h2>
+  <blockquote class="quote"><p>&quot;gh secure enables five repository security settings with just one command, including branch protection, secret scanning, Dependabot, and CodeQL. Try out the free GitHub CLI extension from the GitHub Security Lab.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>把分支保护、secret scanning、Dependabot、CodeQL 等默认配置收敛成一条 CLI 命令，适合批量给组织内仓库补齐基线，也方便写进新仓库初始化脚本。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135891963798765935" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">Anthropic 与数学家 David Jordan 合作，把量子拓扑形式化进 Lean</h2>
+  <blockquote class="quote"><p>&quot;Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean). In this post, he describes the methods that produced this library of high-quality formal mathematics.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是&quot;AI 辅助形式化&quot;在几乎空白的数学分支上从零建库的案例，方法论文档对做 Lean 形式化、证明工程与数学数据管线的团队有参考价值；与之前 Claude Conjectures 的资助计划属不同线索。</p></div>
+  <div class="item-src">
+    <span class="handle">@AnthropicAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135847190467641383" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">一位与中国机器人公司合作做仿真器的从业者：被问&quot;西方谁领先&quot;时对方答&quot;Tesla&quot;，理由是&quot;他们在真实工厂里造机器人&quot;</h2>
+  <blockquote class="quote"><p>&quot;Just talked with a Chinese AI team building simulators for Chinese robot companies. ... &#x27;Who do you think is ahead in Western world?&#x27; &#x27;Tesla.&#x27; &#x27;Why?&#x27; &#x27;They are building their robot in the middle of a real factory.&#x27; Then explained why that is important.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>观点本身是访谈转述而非结论，但点出一个可验证的工程差异——真实产线数据 vs 纯仿真数据在具身智能训练中的权重。做 sim2real 的团队可留意其后续视频。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135940803541549066" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 Hy4.1 Flash 的 Agent Arena 成本-性能对比（ITEM1）——它是当前开源模型里&quot;每任务中位成本&quot;最值得拿来算账的一条。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">腾讯混元 Hy4.1 Flash 登 Code Arena: WebDev 开源第 10，Agent Arena 开源第 7，中位成本 $0.06/任务</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">OpenAI 发布 EIM-1 内部 agent 实验完整报告：agent 训练&quot;女儿&quot;模型、办婚礼、用汉明码藏信息</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">sama 提出设立联邦 AI 监管机构，给出五项原则，并称 OpenAI 已主动放缓能力提升速度</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">gptme：MIT 许可的开源终端 coding agent，支持 ssh / tmux / headless 服务器 / CI</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">Tern：开源终端，pane 跨重启保活，可从手机或浏览器接管</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">GitHub Security Lab 发布 gh secure：一条命令开启五项仓库安全设置</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">Anthropic 与数学家 David Jordan 合作，把量子拓扑形式化进 Lean</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">一位与中国机器人公司合作做仿真器的从业者：被问&quot;西方谁领先&quot;时对方答&quot;Tesla&quot;，理由是&quot;他们在真实工厂里造机器人&quot;</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-24 06:00 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
