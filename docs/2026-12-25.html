@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-25 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-25</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">圣诞日信息量偏薄：真正对开发者有用的只有几条——Antigravity 桌面端 30 语言本地化、Apple 开源容器工具在 Apple silicon 上跑 Linux 容器、一个跨 JSON/YAML/TOML/XML 的统一查询语法工具，以及一条关于&quot;agent 不能自证执行日志&quot;的工程观点。其余多为节日问候、FSD 演示与加密行情喊单。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>7 条</span><span>40 推文</span><span class="sig sig-weak">信号 弱</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Antigravity 桌面端上线 30 种语言本地化，启动自动匹配系统语言</h2>
+  <blockquote class="quote"><p>&quot;The Antigravity app is now localized in 30 languages. On startup, the Antigravity desktop app automatically matches your system language, including Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi, Vietnamese, and more. Switch languages anytime without restarting under Settings &gt; Appearance &gt; Language.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对非英语团队是纯体验改进；切换语言无需重启，说明语言包是运行时加载而非打包进构建，值得参考其 i18n 实现思路。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136339492994711864" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Apple 开源容器工具：在 Apple silicon Mac 上以轻量虚拟机方式跑 Linux 容器，无需 Linux 宿主</h2>
+  <blockquote class="quote"><p>&quot;You don&#x27;t need a Linux host to run Linux containers on your Mac. Apple&#x27;s open-source container tool runs them as lightweight virtual machines on Apple silicon Macs.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>本地开发/CI 复现 Linux 环境时，可少一层 Docker Desktop 依赖；对需要在 Mac 上跑 agent 沙箱或 Linux-only 工具链的开发者有直接价值。注意原文未给出性能与网络/卷挂载细节，需自行验证。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136339426112643475" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">一个语法统一查询与修改 JSON / YAML / TOML / XML</h2>
+  <blockquote class="quote"><p>&quot;Query and modify json, yaml, toml, xml with one syntax&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>配置类文件在 agent 工作流里被频繁读写，统一查询语法可减少&quot;每种格式一套工具&quot;的胶水代码；适合作为 agent 的配置编辑工具层候选。原文未披露项目名与许可，需点链接确认。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136294113465287063" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">观点：agent 不应是自己执行日志的唯一证人（Anti-Self-Attestation）</h2>
+  <blockquote class="quote"><p>&quot;An agent can report that it completed a task, but that doesn&#x27;t automatically prove the task was done correctly. Real verification needs independent evidence, not just a report from the system being checked... An AI agent shouldn&#x27;t be the only witness to its own work.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>直接对应 agent 验收设计——把&quot;agent 自述完成&quot;与&quot;独立复现证据&quot;分离，是评测与生产验收的通用原则。该帖为厂商（Actum）推广内容，观点可采纳，产品宣称需打折看。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136340448230736089" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Xalgorix：开源 Go 渗透测试 agent，只报告可复现的漏洞</h2>
+  <blockquote class="quote"><p>&quot;Xalgorix (open source, Go, Apache-2.0, ~1.7k stars) only reports what it can prove: every finding is re-tested by a separate verifier, and anything it can&#x27;t reproduce is flagged for review — never presented as confirmed... self-hosted, bring your own LLM key or run fully offline with Ollama.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>帖中总结的三条可迁移到任何漏洞发现/审计 agent：报告前独立复现、不确定结果不伪装成已确认、安全默认值写进代码（仅本地 dashboard、拒绝内网目标）。22 阶段覆盖注入、SSRF、IDOR、业务逻辑与子域接管。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136340447928676647" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">levelsio 报 X 平台 bug：X Web 内的 Grok 不知道自己在跟哪个用户对话，后确认是 EU 默认设置所致</h2>
+  <blockquote class="quote"><p>&quot;makes no sense Grok inside X Web has no idea which user it&#x27;s talking to, seems it should be part of its system prompt?&quot; / &quot;Okay it turned out to be EU regulation and a setting they have to disable by default to not share your personal info WITH YOUR OWN AI AGENT&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>一个真实的 agent 身份上下文缺失案例——用户身份未注入 system prompt 会导致回答错位；同时提示合规默认值（默认不共享个人数据）与产品可用性之间的冲突，做 EU 市场时需提前设计显式授权路径。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135970729661464789" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">sama 转发：现在可以为动画、游戏开发、播客、视频生成音效</h2>
+  <blockquote class="quote"><p>&quot;Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>音效生成补齐了&quot;视频/动画生成&quot;链路里长期缺失的一环，对做多模态 agent 流水线的人意味着可把音频作为可编程输出接入。原文未说明具体产品与 API，需点链接确认。</p></div>
+  <div class="item-src">
+    <span class="handle">@sama</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2135894450614550969" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 Apple 开源容器工具那条——在 Apple silicon 上直接跑 Linux 容器，对本地 agent 沙箱和跨平台开发环境是立刻能用上的改动。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Antigravity 桌面端上线 30 种语言本地化，启动自动匹配系统语言</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Apple 开源容器工具：在 Apple silicon Mac 上以轻量虚拟机方式跑 Linux 容器，无需 Linux 宿主</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">一个语法统一查询与修改 JSON / YAML / TOML / XML</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">观点：agent 不应是自己执行日志的唯一证人（Anti-Self-Attestation）</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">Xalgorix：开源 Go 渗透测试 agent，只报告可复现的漏洞</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">levelsio 报 X 平台 bug：X Web 内的 Grok 不知道自己在跟哪个用户对话，后确认是 EU 默认设置所致</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">sama 转发：现在可以为动画、游戏开发、播客、视频生成音效</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-25 05:57 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
