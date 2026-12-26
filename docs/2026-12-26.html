@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-26 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-26</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日主线是两条工程向信号：一是 Musk 披露 Grok 3.6T 训练跑在 22 万张 GB300 上、自研 C/C++ 栈替代 JAX、瓶颈从算力转到网络，并借用 Starlink 软件解决&quot;flappy links&quot;；二是 levelsio 用 Claude Code 把站点从 Vercel 迁到 Cloudflare，月托管费从 $1100 降到 $47，把&quot;agent 迁移&quot;变成可复算的成本账。其余为若干 agent 工程工具与验收方法论。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>8 条</span><span>40 推文</span><span class="sig sig-strong">信号 中（两条强信号 + 若干方法论与工具，但多为观点与二手转述）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button><button type="button" class="fbtn" data-f="其他">其他</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="中国相关">中国相关</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Musk 披露 Grok 3.6T 训练细节：22 万张 GB300、自研 C/C++ 栈、瓶颈在网络而非算力</h2>
+  <blockquote class="quote"><p>&quot;a 3.6 trillion-parameter Grok model on 220,000 GPUs in ~20 days, and the real limit isn&#x27;t computing power. It&#x27;s the network between the chips&quot;；&quot;the clunky old JAX stack couldn&#x27;t scale beyond ~45k GPUs&quot;；&quot;would not be possible without using Starlink software for the training networking layer&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对做大规模训练/推理基础设施的人，这条的价值不在参数规模，而在三个工程约束被公开点名：跨机网络带宽（NVLink ~1.8 TB/s/GPU vs 出机 ~800 Gb/s）、straggler GPU 的同步等待、以及&quot;flappy link&quot;与 packet overhead 的传输层问题。自研 C++ 栈换来效率但牺牲架构灵活性——换模型结构就要重写底层 kernel，这是明确的取舍。另注意&quot;looped model k=2&quot;（层复用两次）与&quot;3.6T 太大不适合在线服务、更适合当 teacher/RL evaluator&quot;的定位说法。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136636323280847113" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2136539587228938484" target="_blank" rel="noopener">原文2</a><a class="src" href="https://x.com/i/web/status/2136587547828494599" target="_blank" rel="noopener">原文3</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">levelsio 用 Claude Code 完成 Vercel → Cloudflare 全量迁移，月托管费 $1100 → $47</h2>
+  <blockquote class="quote"><p>&quot;Move from Vercel to Cloudflare; make no mistake; do the entire job end to end; only bother me when you need help with the keys; once done, test it really well for bugs, security, seo. Dont forget about crons, webhooks...&quot;；&quot;The cost of moving was 12% of my weekly $100 Claude Code subscription.&quot;；&quot;The hosting price went from $1100 per month to $47/mo&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>可复用的 prompt 结构值得抄：明确&quot;端到端、只在需要密钥时打断我、完成后自测 bug/安全/SEO、别忘 cron 与 webhook&quot;。人工介入点只有 12 个密钥，总耗时约 4 小时。结论是 vendor lock-in 的迁移成本被 agent 显著压低——但注意这是单一案例，且迁移后仍需人工确认。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136498056757473583" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="其他">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-zinc">其他</span>
+  </div>
+  <h2 class="item-title">AI 游戏开发的&quot;完成度五层&quot;与五条研发规则：不要把 L1 当 L4 交付</h2>
+  <blockquote class="quote"><p>&quot;很多 AI 开发任务实际上只完成了 L1，却被当成 L4 交付了&quot;；&quot;① 没有实际运行，不允许宣称功能正常。② 没有测试证据，不允许宣称问题已经修复。③ 没有修改前后的对比，不允许宣称体验得到提升。④ 没有回归测试，不允许宣称修改没有影响其他功能。⑤ 无法验证的内容，必须明确标记为未验证&quot;；&quot;不要把 AI 的执行汇报当作交付物&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>L1 代码实现 / L2 功能验证 / L3 体验验收 / L4 产品验收 / L5 用户验证的分层，可直接搬进任何 agent 交付流程。配套建议是开发 Agent、测试 Agent、评审 Agent 三方独立，交付物必须是可运行产物、截图、录像、测试报告而非文字汇报。与近期&quot;agent 不应是自己执行日志的唯一证人&quot;的思路同源，但这里给出了可落地的验收清单。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136701092306284903" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">awesome-harness-engineering：agent 工程模式参考库（工具设计 / 上下文 / 记忆 / 沙箱 / 权限 / 编排 / evals）</h2>
+  <blockquote class="quote"><p>&quot;A curated reference for agent engineering. Explore tool design, context management, memory, sandboxing, permissions, orchestration, and evals. Useful when you know what&#x27;s broken but don&#x27;t know which pattern to use.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>定位是&quot;知道哪里坏了但不知道该套哪个模式&quot;时的索引，覆盖的七个维度基本就是 agent harness 的完整切面。适合作为团队内部规范文档的对照表，而非教程。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136701125340676150" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="中国相关">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-rose">中国相关</span>
+  </div>
+  <h2 class="item-title">Kimi K3.2 Flash 实测：Personal Agent 场景稳定性优于 DeepSeek V4 Pro，作者称未来几周将开放权重</h2>
+  <blockquote class="quote"><p>&quot;同一个任务跑三次，只要有一次成功就算过，Kimi和DeepSeek V4 Pro都是100%。但如果要求三次全部成功，Kimi是81.8%，DeepSeek V4 Pro就只剩50%了&quot;；&quot;Kimi已经宣布未来几周会开放模型权重&quot;；&quot;听说这个模型也不大，就几百B的样子&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>值得注意的不是分数而是评测设计——&quot;三次全过&quot;比&quot;三次过一&quot;更能暴露环境变量扰动下的鲁棒性差异，这对 Personal Agent 类任务（购物工单等）是更贴近真实的指标。作者自建 PA Hard bench，环境与工具均为 mock。权重开放时间与参数量为作者转述，未获官方确认。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136701134060609538" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Rust 写的轻量 3D 建模引擎，面向 AI agent，提供 CLI / WASM / MCP 三种接入</h2>
+  <blockquote class="quote"><p>&quot;A lightweight Rust-based 3D modeling engine built for AI agents, with CLI, WASM and MCP support.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>同时给 CLI、WASM、MCP 三条入口是当前 agent 工具的主流做法——CLI 给 shell agent，WASM 给浏览器/沙箱，MCP 给宿主集成。对做 3D 资产生成流水线的团队可关注，但材料中未给出性能与许可信息，需自行核实。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136635623536750818" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Ant 的 Agent-Venus Mac demo：窗口位置变化时重新校验并阻止点击</h2>
+  <blockquote class="quote"><p>&quot;The app checks the window position again and blocks the click if it&#x27;s changed.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>computer-use agent 的一个具体失效模式被处理了——用户移动窗口导致坐标失效。做法是点击前二次校验窗口位置，不匹配则中止。这是 GUI agent 里成本极低但收益明确的防御性检查，值得在自己的 computer-use 实现里加一条。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136700929940316344" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">levelsio 转述：旧金山社交地位正从&quot;融资/收入&quot;转向&quot;能否拿到 OpenAI/Anthropic 工程师的预发布模型与免费 token&quot;</h2>
+  <blockquote class="quote"><p>&quot;They rate you by how close you are to OpenAI and Anthropic engineers and them giving you access to the latest models (before everyone else) and giving you billions or trillions of free tokens to work with&quot;；&quot;This is obviously somewhat exaggerrated maybe&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>无（属观察性转述，作者本人也标注可能夸张）。若成立，含义是差异化来源从&quot;能不能做&quot;转向&quot;能不能负担 1000x token 消耗 + 能否提前拿到模型&quot;——对独立开发者是资源门槛上升的信号。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136700100344676643" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 levelsio 的 Vercel → Cloudflare 迁移帖——它把&quot;agent 能不能真的替你做完整工程迁移&quot;变成了一个有成本、有耗时、有 prompt 原文的可核对案例。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Musk 披露 Grok 3.6T 训练细节：22 万张 GB300、自研 C/C++ 栈、瓶颈在网络而非算力</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">levelsio 用 Claude Code 完成 Vercel → Cloudflare 全量迁移，月托管费 $1100 → $47</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">AI 游戏开发的&quot;完成度五层&quot;与五条研发规则：不要把 L1 当 L4 交付</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">awesome-harness-engineering：agent 工程模式参考库（工具设计 / 上下文 / 记忆 / 沙箱 / 权限 / 编排 / evals）</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">Kimi K3.2 Flash 实测：Personal Agent 场景稳定性优于 DeepSeek V4 Pro，作者称未来几周将开放权重</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">Rust 写的轻量 3D 建模引擎，面向 AI agent，提供 CLI / WASM / MCP 三种接入</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">Ant 的 Agent-Venus Mac demo：窗口位置变化时重新校验并阻止点击</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">levelsio 转述：旧金山社交地位正从&quot;融资/收入&quot;转向&quot;能否拿到 OpenAI/Anthropic 工程师的预发布模型与免费 token&quot;</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-26 05:51 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
