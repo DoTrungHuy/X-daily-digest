@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-27 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-27</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今日材料里真正有工程增量的只有两条：Block 开源聊天协议 buzz 把&quot;agent 身份 + 消息签名 + 可遍历 relay&quot;做成基础设施，以及 Synthadoc 这类带行级引用的自托管 LLM wiki。其余多为榜单口水、产品宣传与生活向内容，整体信号偏弱。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>8 条</span><span>40 推文</span><span class="sig sig-weak">信号 弱（多数条目为观点或宣传，缺少可验证的新版本/修复信息）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="中国相关（南亚市场，非中国；归入&quot;其他&quot;更准确，此处按地域类产品动态列示）">中国相关（南亚市场，非中国；归入&quot;其他&quot;更准确，此处按地域类产品动态列示）</button><button type="button" class="fbtn" data-f="其他">其他</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Block 开源 buzz：面向人与 agent 的聊天 relay，消息签名、可遍历、内置 watches/timers/workflows</h2>
+  <blockquote class="quote"><p>&quot;buzz is Block&#x27;s open source chat for people and agents... All agents get their own identity / Every message is signed / Edits are new signed messages / All data is traversable (so long as the agent has the access. Determined by you) / Core agent infra is supported out of the box: watches, timers, workflows&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>把&quot;agent 间通信&quot;从临时脚本升级为可审计协议——签名消息 + 编辑即新消息，天然适合做 agent 行为的可追溯日志；作者还把服务器告警、测试结果、发布事件一并灌进同一个 relay，等于用聊天总线替代部分 webhook/队列。若你在做多 agent 编排，值得对照其权限模型（访问范围由人决定）而非自造消息格式。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136834997005000947" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Synthadoc：自托管 LLM wiki，把 PDF/Office/网页/视频编译成带行级引用的 Markdown，并标记矛盾</h2>
+  <blockquote class="quote"><p>&quot;An open-source, self-hosted LLM wiki that compiles your documents into cited Markdown pages. Synthadoc turns PDFs, Office files, web pages and video into a wiki where every answer cites its source lines and contradictions get flagged.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>两个设计点对 RAG 工程有参考价值——答案必须回指源文件行号（可验证性），以及主动检测文档间矛盾（而非静默取一个版本）。适合内部知识库/合规文档场景，自托管也规避了把文档外发的顾虑。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137021405195886822" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">Notion 内部用法：用 Notion DB 当 agent 之间的工单总线</h2>
+  <blockquote class="quote"><p>&quot;I connect my agents using a @NotionHQ DB / Let them make tickets for each other !! / My @instinct manages my @Muse and my custom agent this way. / My UI is instinct&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>一种低成本的 agent 协作模式——不做专用消息层，直接用现成数据库当任务队列，人也能在同一界面里看和改。适合小团队/个人项目，代价是并发与状态机语义要靠约定而非协议保证。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136844769217376702" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">关于 agent 沙箱的科普短片：为什么 agent 需要的边界不同于容器</h2>
+  <blockquote class="quote"><p>&quot;There&#x27;s a lot of sandbox content out there right now, and most of it assumes the basics. In under three minutes, this video covers what a sandbox actually is from the ground up: what an agent can touch without one, what changes when you add one, and why agents need a different boundary than a container&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>如果你在给团队做 agent 安全基线，这条提供了一个&quot;从零讲起&quot;的框架；核心论点是容器边界 ≠ agent 边界（agent 的威胁面包含工具调用与审批流，不只是文件系统）。三分钟，适合作为内部培训素材。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137050872521658588" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="中国相关（南亚市场，非中国；归入&quot;其他&quot;更准确，此处按地域类产品动态列示）">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-rose">中国相关（南亚市场，非中国；归入&quot;其他&quot;更准确，此处按地域类产品动态列示）</span>
+  </div>
+  <h2 class="item-title">DOIT v1.2.0：基于 Sarvam AI 的 Windows 语音 agent，支持 Hindi/English/Hinglish，发送前需人工批准</h2>
+  <blockquote class="quote"><p>&quot;An Indian developer just shipped DOIT v1.2.0, a windows AI agent built on Sarvam AI. Speak in Hindi, english or Hinglish, and it opens apps, fills forms and waits for your approval before it sends.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>值得注意的不是模型而是交互约束——&quot;发送前等待批准&quot;把高风险动作（发消息/提交表单）留在人类回路里，这是消费级 agent 少见的保守设计；多语混说（Hinglish）也是本地化 agent 的真实难点。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137061344394535310" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">levelsio 的 token 经济学观点：花几个月做 vs 花 $1000 让别人做，差别不在钱</h2>
+  <blockquote class="quote"><p>&quot;When you spend months of something it&#x27;s super fun and you learn a lot / When you spend $1000 &#x27;make this thing&#x27; there is little to no differentiation with the other guy except that you spent $1000 / This is token economics&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对独立开发者的直接提醒——当生成成本趋近于零，差异化来自你投入的时间与判断，而非预算。可作为评估&quot;该不该外包给 agent&quot;的一个粗糙但有用的判据。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136884325358686636" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">模型榜单口水：Gemini 4 Neon 与 Grok 4.8 的对比讨论，以及&quot;Grok 4.8 需 3.6T 才能对上 Neon 2&quot;的说法</h2>
+  <blockquote class="quote"><p>&quot;Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2&quot; / &quot;These are the last AA benchmarks, but we&#x27;ve made many improvements since then&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>无（均为未附数据的口头比较，且发言方自述&quot;基准之后又有改进&quot;，无法据此做技术判断）。仅作&quot;下一代模型规模竞赛仍在继续&quot;的氛围参考。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137043760143814680" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="其他">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-zinc">其他</span>
+  </div>
+  <h2 class="item-title">Notion 开放 2027 夏季软件工程实习申请</h2>
+  <blockquote class="quote"><p>&quot;Spend Summer 2027 building at Notion HQ. Software Engineering Intern applications are open&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>面向在校生的实际机会，时间点偏早（2027 暑期），适合现在开始准备。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2136900796956717510" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 ITEM1 的 buzz——它是这批材料里唯一给出完整 agent 通信协议设计（身份、签名、可遍历、权限由人定）的东西，其余多为观点与宣传。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Block 开源 buzz：面向人与 agent 的聊天 relay，消息签名、可遍历、内置 watches/timers/workflows</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Synthadoc：自托管 LLM wiki，把 PDF/Office/网页/视频编译成带行级引用的 Markdown，并标记矛盾</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">Notion 内部用法：用 Notion DB 当 agent 之间的工单总线</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">关于 agent 沙箱的科普短片：为什么 agent 需要的边界不同于容器</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">DOIT v1.2.0：基于 Sarvam AI 的 Windows 语音 agent，支持 Hindi/English/Hinglish，发送前需人工批准</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">levelsio 的 token 经济学观点：花几个月做 vs 花 $1000 让别人做，差别不在钱</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">模型榜单口水：Gemini 4 Neon 与 Grok 4.8 的对比讨论，以及&quot;Grok 4.8 需 3.6T 才能对上 Neon 2&quot;的说法</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">Notion 开放 2027 夏季软件工程实习申请</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-27 05:42 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
