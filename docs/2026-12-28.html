@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-28 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-28</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今天可用的高信号材料不多：一条是 Google Antigravity 移动端的设计细节（agent 长任务下的&quot;Needs You&quot;审批流），一条是 garak 的 LLM 应用安全扫描（190+ 探针），其余多为观点与噪音；整体偏弱，建议只挑 2-3 条看。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>6 条</span><span>40 推文</span><span class="sig sig-weak">信号 弱（无新版本发布、无官方公告级更新；多为观点、营销与无关内容）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="其他">其他</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Google Antigravity 移动端设计复盘：长任务 agent 的&quot;Needs You&quot;审批流与单手操作</h2>
+  <blockquote class="quote"><p>&quot;When agents take on longer tasks, you shouldn&#x27;t have to stay tied to your desk just to unblock a run or review progress. This video walks through how we built a quiet Home view with a Needs You filter, one switcher for paired machines and remote environments, one-handed approvals above the composer, inline plan comments and code diffs, and adaptive side-by-side layouts for foldables and tablets.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是对&quot;agent 长跑时人机交互界面&quot;的一份具体设计清单——把&quot;需要人介入&quot;做成一级筛选（Needs You）、把审批按钮放在输入框上方以便单手操作、把 plan 评论与 diff 内联展示。做 agent 产品 UI 的可以直接对照抄结构；注意这是设计讲解视频，不是新功能发布。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137356588222460088" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">garak：上线前用 190+ 探针扫描 LLM 应用的越狱、提示注入与数据泄露</h2>
+  <blockquote class="quote"><p>&quot;Deploying an LLM app without testing whether it can be jailbroken or leak data? garak scans your LLM-backed app for jailbreaks, prompt injection and data leakage using over 190 probes, before you ship.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>把红队扫描当作 CI 里的一步，而不是上线后的补救。对自建 agent / RAG 应用，提示注入与数据外泄是最常见的两类真实风险，190+ 探针的覆盖面适合作为基线回归。原文未给出具体版本号或基准数据，需自行验证误报率。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137389582530535436" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">levelsio：Bending Spoons 式&quot;极简运营&quot;在 post-AGI 语境下成立——买有护城河的产品，然后跑瘦</h2>
+  <blockquote class="quote"><p>&quot;Less people removes bureaucracy and makes them much faster at fixing bugs and adding new features, in addition to increasing profit margins to extremely high levels... they explicitly buy products that already have moats like distribution and network effects. And then just run them lean and agile. That&#x27;s much easier than trying to build new products now in a market that&#x27;s flooded with AI generated apps where it&#x27;s harder than ever to get traction!&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对独立开发者/小团队的现实含义是——在 AI 生成应用泛滥、获客变难的环境里，&quot;从零做新产品&quot;的期望值下降，而&quot;接手已有分发/网络效应的资产并压缩成本&quot;的相对回报上升。属于观点，非数据结论。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137426912049852442" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">levelsio：软件正在变成&quot;临时产物&quot;——即时生成、即时使用，最终被使用的只有 AI</h2>
+  <blockquote class="quote"><p>&quot;software is now becoming fully ephemeral... And instantly generated (now in hours, next year in minutes, then seconds and miliseconds) And used by whoever asked for it (like fully personal software)... &#x27;Everyone is building something and no one is using anything&#x27; That&#x27;s logical because the only thing used in the end will be the AI... There are a few exceptions here where you have something AI doesn&#x27;t have yet: network effects, distribution, capital&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>可作为产品定位的检验问题——你的产品是否只依赖&quot;软件本身&quot;这一层？若是，则长期护城河需要落在网络效应、分发或资本三者之一。纯观点，无实证支撑。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137130869139931146" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Notion 标签页性能更新：多标签场景下切换更快</h2>
+  <blockquote class="quote"><p>&quot;For two weeks, I was reloading a specific @NotionHQ window while the other tabs stayed untouched. That&#x27;s why I love this update. Tabs are now faster and work much better in Notion.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>如果你把 Notion 当 agent 工单总线或长期知识库（此前已讨论过的用法），多标签常驻是常态，这次是标签页性能修复，属于体验层改进，无 API 变化。原文未给出具体性能数字。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137284858644963657" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="其他">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-zinc">其他</span>
+  </div>
+  <h2 class="item-title">Paribu 交易所 1358 万美元被盗：入口是第三方安全工具的 SQL 注入 + 一名员工的 GitHub 会话 cookie</h2>
+  <blockquote class="quote"><p>&quot;Turkish crypto exchange Paribu says its $13.58M hack started with a SQL injection in a third-party security tool and one employee&#x27;s GitHub session cookie. Then 39 withdrawals in about 12 minutes. The CEO thinks AI helped, but that&#x27;s his read, not forensics yet. The security tool was the way in, which is kind of the worst part.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>供应链侧的两个老问题仍然致命——(1) 安全类第三方工具本身成为攻击面；(2) 员工浏览器会话 cookie 泄露即可横向移动。对工程团队的直接动作：审计第三方安全/监控工具的权限边界，缩短会话有效期并做设备绑定。注意&quot;AI 参与&quot;目前只是 CEO 说法，尚无取证结论。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137310769977098504" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 ITEM1 的 Antigravity 移动端设计复盘——它是这批材料里唯一能直接抄进 agent 产品交互设计的具体内容。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Google Antigravity 移动端设计复盘：长任务 agent 的&quot;Needs You&quot;审批流与单手操作</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">garak：上线前用 190+ 探针扫描 LLM 应用的越狱、提示注入与数据泄露</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">levelsio：Bending Spoons 式&quot;极简运营&quot;在 post-AGI 语境下成立——买有护城河的产品，然后跑瘦</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">levelsio：软件正在变成&quot;临时产物&quot;——即时生成、即时使用，最终被使用的只有 AI</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">Notion 标签页性能更新：多标签场景下切换更快</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">Paribu 交易所 1358 万美元被盗：入口是第三方安全工具的 SQL 注入 + 一名员工的 GitHub 会话 cookie</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-28 06:26 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
