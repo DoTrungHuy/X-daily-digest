@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-30 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-30</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今天值得看的不多：一条是 Google Research 开源的 Agile Deliberation，把&quot;人给标签&quot;改成&quot;AI 主动追问边界案例&quot;的双向对齐流程；另一条是 Grok Bot 真实跑通企业 payroll 与牙医预约，暴露了&quot;前台如何应对个人 agent&quot;这个新问题。其余多为营销、代币喊单与无信息量短帖，已剔除。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>8 条</span><span>40 推文</span><span class="sig sig-weak">信号 弱—中（可用工程信息集中在 2–3 条，噪音占比高）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="其他">其他</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Google Research 开源 Agile Deliberation：把 human-in-the-loop 从单向标注改成双向追问</h2>
+  <blockquote class="quote"><p>&quot;Traditional machine learning requires humans to give rigid labels and clear definitions right from the beginning... Instead of forcing you to write flawless, long prompts, the AI system acts as a collaborative partner to help you map out your exact intent.&quot; / &quot;The system intentionally surfaces blind spots to challenge your rules (&#x27;What about this fruit smoothie? It has raw fruit, but it&#x27;s high in sugar&#x27;).&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对做分类器、内容审核、数据标注管线的团队有直接参考价值——流程是&quot;先给粗基线 → 系统主动抛出边界样本 → 人给自然语言反馈 → 系统自动改写规则&quot;。作者称在真人用户研究中优于标准基线且降低提示词调试疲劳。适合拿来改造现有的 eval / 标注闭环，而不是继续堆 prompt。</p></div>
+  <div class="item-src">
+    <span class="handle">@GoogleAI</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137940655716356180" target="_blank" rel="noopener">原文1</a><a class="src" href="https://x.com/i/web/status/2137940659055087652" target="_blank" rel="noopener">原文2</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Grok Bot 跑完 90 人、$220k 的 payroll，首轮零错误，为会计省约 6 小时</h2>
+  <blockquote class="quote"><p>&quot;Grok Bot did our entire payroll yesterday. 90 employees and $220k. It did it all and gave our accounting manager a report to review. In its first pass, it made no mistakes. It saved her around 6 hours.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>注意其形态是&quot;agent 执行 + 人类复核报告&quot;，而非全自动放行——这是当前财务类 agent 可落地的边界设计。可作为内部 agent 审批流的参照案例（输出物是给复核者的报告，不是直接提交）。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137910612231606659" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Grok Bot 打电话预约牙医被前台追问&quot;她能自称是谁吗&quot;，最终改为短信确认</h2>
+  <blockquote class="quote"><p>&quot;The receptionist&#x27;s first question: &#x27;Can she call herself?&#x27; They wouldn&#x27;t book it over the phone, but they took my preferences and texted me a time, so all I had to do was confirm. This is just the beginning of front desks figuring out their playbook for interacting with personal agents.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>个人 agent 做电话/前台交互时会撞上身份披露与授权问题，实际落地路径往往是&quot;agent 收集偏好 → 人类做最后确认&quot;。做 voice agent 的团队需要把&quot;身份声明&quot;和&quot;降级到异步确认&quot;做成默认分支。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2138025139170156793" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">The Everything Project：MIT 许可，重写 Office / Slack / Photoshop 的开源版本</h2>
+  <blockquote class="quote"><p>&quot;Open a spreadsheet or document in your browser instead of paying for Excel or Google apps. The Everything Project is an MIT-licensed repo rebuilding free open-source versions of Office, Slack, and Photoshop.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>浏览器内可用的表格/文档替代品，MIT 许可便于自托管与二次开发。适合作为内部工具或 agent 可操作文档界面的底座候选，但材料未给出成熟度与功能覆盖细节，需自行验证。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2138110331595657566" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">OR-Tools 官方推广：车辆路径、排程、装箱求解器，Python / C# / Java 直接调用</h2>
+  <blockquote class="quote"><p>&quot;Optimization problems don&#x27;t have to mean writing C++ or guessing at a solution. OR-Tools gives you vehicle routing, scheduling, and packing solvers in Python, C#, or Java, with tutorials and examples to start.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>无新增版本信息，属常规推广。若你的 agent 需要做排班、路径、装箱类确定性求解，OR-Tools 仍是低门槛选项——把求解器交给工具、把建模交给 LLM 是常见分工。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2138155628472541241" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="其他">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-zinc">其他</span>
+  </div>
+  <h2 class="item-title">Bitplanet 观点：agent 需要独立身份，信用应挂在密钥地址而非代码里</h2>
+  <blockquote class="quote"><p>&quot;There can be a million identical copies of an AI agent. You can&#x27;t tell good work apart in a crowd you can&#x27;t tell apart. So Bitplanet starts with identity. Credit builds up under one agent&#x27;s key, not inside its code. The code can be copied. The address can&#x27;t.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>提出&quot;agent 身份 ≠ agent 代码&quot;的区分，与近期关于 agent 自我证明、可审计性的讨论同向。属项目方自述，尚无独立验证，仅作思路参考。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2138158141913112907" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">JetBrains 策略 VP 在 AWS re:Invent 的说法：&quot;代码只是输入，能跑的软件才是产出&quot;</h2>
+  <blockquote class="quote"><p>&quot;&#x27;Code is just an input. Working software is the outcome.&#x27; There is no shortage of bold 2027 predictions about AI replacing developers.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>无。属会议宣传引语，未给出可验证数据或方法。</p></div>
+  <div class="item-src">
+    
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2138038640856948813" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">Notion 一句式宣传：&quot;写一次，让每个 agent 都能读到&quot;</h2>
+  <blockquote class="quote"><p>&quot;Write it down once. Let every agent read it.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>无新增技术细节，延续此前 Notion 把 DB 当 agent 工单总线的思路，本次仅为口号式表述。</p></div>
+  <div class="item-src">
+    <span class="handle">@NotionHQ</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2137751048836252108" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 Google Research 的 Agile Deliberation——它是这批材料里唯一带完整流程、可迁移到你现有标注/eval 管线的工程内容。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Google Research 开源 Agile Deliberation：把 human-in-the-loop 从单向标注改成双向追问</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Grok Bot 跑完 90 人、$220k 的 payroll，首轮零错误，为会计省约 6 小时</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">Grok Bot 打电话预约牙医被前台追问&quot;她能自称是谁吗&quot;，最终改为短信确认</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">The Everything Project：MIT 许可，重写 Office / Slack / Photoshop 的开源版本</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">OR-Tools 官方推广：车辆路径、排程、装箱求解器，Python / C# / Java 直接调用</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">Bitplanet 观点：agent 需要独立身份，信用应挂在密钥地址而非代码里</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">JetBrains 策略 VP 在 AWS re:Invent 的说法：&quot;代码只是输入，能跑的软件才是产出&quot;</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">Notion 一句式宣传：&quot;写一次，让每个 agent 都能读到&quot;</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-30 06:20 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
