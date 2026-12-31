@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2026-12-31 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2026-12-31</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">今天可用的技术信号偏少：一条关于&quot;智能钱包里 agent 权限边界&quot;的工程反思、一个专门给编程 agent 挑网页设计毛病的开源项目，以及一篇关于企业 AI 落地为何难、FDE 为何重要的长文，是少数值得点开的内容；其余多为体育、政治口水、meme 币推广与生活类内容。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>6 条</span><span>40 推文</span><span class="sig sig-weak">信号 弱</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button><button type="button" class="fbtn" data-f="大佬官方">大佬官方</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">智能钱包 agent 的难点不在 AI，而在&quot;它永远不许做什么&quot;</h2>
+  <blockquote class="quote"><p>&quot;I built a smart wallet where an AI agent executes trades for the user. The hardest part was not the AI. It was deciding what the agent is never allowed to do.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>与之前&quot;agent 需要独立身份/信用挂在密钥地址&quot;的讨论互补——这条讲的是反面：显式禁令清单（deny-list）与不可逆操作边界，应作为 agent 钱包/交易类产品的第一设计对象，而非模型能力。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2138519798489497782" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Impeccable：给编程 agent 用的网页设计审查器，63 条规则不调模型即可抓 AI 痕迹</h2>
+  <blockquote class="quote"><p>&quot;Paul Bakaus 开源了 Impeccable……它能帮编程 Agent 挑出网页设计的毛病，然后再改好看，还有 63 条检测规则，不用调模型就能抓出紫色渐变这些 AI 常见痕迹&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>把&quot;设计验收&quot;做成确定性规则集而非再调一次模型，成本低、可复现，适合接进 coding agent 的收尾检查环节；注意推文中&quot;133936 star&quot;数字明显异常，建议以仓库实际数据为准。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2138519762573685216" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">企业 AI 落地复盘：200+ 文件夹、数千份复杂文档，调模型是最简单的一环</h2>
+  <blockquote class="quote"><p>&quot;真正复杂的是数据清洗、文档解析、元数据管理、知识组织、检索策略、权限控制，以及如何确保最终答案具有可靠的依据……涉及明确业务规则的部分，应该尽可能交给确定性程序；涉及语义理解和非结构化信息的部分，可以交给模型；涉及高风险和不可逆操作的部分，则需要适当引入人工审核。&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>给出一个可操作的分层原则（确定性逻辑 / 模型 / 人工审核各归其位），并强调 Ontology 与评测体系；对做企业知识库、RAG 的团队是直接的踩坑清单。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2138519625319194699" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="大佬官方">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-blue">大佬官方</span>
+  </div>
+  <h2 class="item-title">一条被吐槽的&quot;道歉&quot;：一个月内连发 GPT-6.3 Astra、原生音视频理解、Codex Persistent mode、Skydive、GPT-Live-1.2、GPT-Ada，并反复重置限流</h2>
+  <blockquote class="quote"><p>&quot;The amount of stuff we shipped in December is something we should have been way more transparent about…… Humans here decide when to reset your rate limits. In this particular case, that human was me.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>内容本身是自嘲式营销，但透露了两个可核实的产品信号——Codex 的 Persistent mode 与原生音视频理解已进入发布节奏；对依赖 API 限流的团队，说明&quot;限流重置&quot;是人工决策而非系统保证，容量规划不能依赖它。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2138488687654748540" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">levelsio：付费产品需要&quot;可信度信号&quot;，否则用户不愿承认自己被坑</h2>
+  <blockquote class="quote"><p>&quot;the difference is nobody wants to signal they&#x27;re an idiot getting ripped off. There has to be some credibility that what you bought is &#x27;worth it&#x27;&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>对独立开发者定价与定位的提醒——用户买的不只是功能，还有&quot;这笔钱花得说得过去&quot;的社会证明；与之前&quot;token 单价不是正确优化目标&quot;的讨论同属价值表达问题。</p></div>
+  <div class="item-src">
+    <span class="handle">@levelsio</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2138515467975508004" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">Proxmox VE Helper-Scripts（社区版）：700+ 脚本、共享引擎，一条命令部署 Jellyfin 等服务</h2>
+  <blockquote class="quote"><p>&quot;Tired of hand-building every container and VM just to run Jellyfin? Proxmox VE Helper-Scripts (Community Edition) deploys services like Jellyfin from one pasted command, with 700+ scripts on a shared engine.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>自托管/家庭实验室场景的省事方案；对需要在本机跑 agent 依赖服务（数据库、媒体、队列）的开发者，可作为快速起环境的参考。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2138512983059992694" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 ITEM3 那篇企业 AI 落地复盘——它把&quot;模型不是难点&quot;讲成了可执行的分层原则。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">智能钱包 agent 的难点不在 AI，而在&quot;它永远不许做什么&quot;</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">Impeccable：给编程 agent 用的网页设计审查器，63 条规则不调模型即可抓 AI 痕迹</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">企业 AI 落地复盘：200+ 文件夹、数千份复杂文档，调模型是最简单的一环</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">一条被吐槽的&quot;道歉&quot;：一个月内连发 GPT-6.3 Astra、原生音视频理解、Codex Persistent mode、Skydive、GPT-Live-1.2、GPT-Ada，并反复重置限流</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">levelsio：付费产品需要&quot;可信度信号&quot;，否则用户不愿承认自己被坑</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">Proxmox VE Helper-Scripts（社区版）：700+ 脚本、共享引擎，一条命令部署 Jellyfin 等服务</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2026-12-31 06:17 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
