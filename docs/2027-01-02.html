@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="每日 X 精读 — twitter-cli + DeepSeek 自动策展"/>
+  <meta name="theme-color" content="#0a0a0b"/>
+  <title>Digest 2027-01-02 · X Daily Digest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=20260712c"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Daily Digest</span>
+      </a>
+      <nav class="topnav">
+        <a class="" href="index.html">首页</a>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest" target="_blank" rel="noopener">源码</a>
+      </nav>
+    </header>
+
+    <main class="main">
+
+<div class="digest-layout">
+  <div class="digest-main">
+    <div class="page-head">
+      <a class="back" href="index.html">← 返回列表</a>
+      <p class="eyebrow">Daily Digest · 2027-01-02</p>
+      <h1 class="page-title">今日精读</h1>
+      <p class="lede">Grok 5 的&quot;成本-智能&quot;曲线被拆开看：低 effort 档领先、max 档几乎不涨分却多花 $3.99/任务；同时一个新基准 PersonalOSWorld 把&quot;子任务成功率 64.7% vs 完整任务 24.5%&quot;的落差摆上台面，agent 评测的度量方式正在被重新审视。</p>
+      <div class="meta-row"><span>过去约 24 小时</span><span>8 条</span><span>40 推文</span><span class="sig sig-mid">信号 中（Grok 5 相关讨论密集但多为体验贴，硬信息集中在成本分析与新基准）</span></div>
+    </div>
+
+    <div class="filters" role="toolbar"><button type="button" class="fbtn on" data-f="*">全部</button><button type="button" class="fbtn" data-f="行业趋势">行业趋势</button><button type="button" class="fbtn" data-f="关注动态">关注动态</button><button type="button" class="fbtn" data-f="中国相关">中国相关</button><button type="button" class="fbtn" data-f="工具更新">工具更新</button></div>
+    <div class="items">
+      
+<article class="item" id="item-1" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">01</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">Grok 5 成本-智能曲线拆解：低 effort 领先，max 档多花 $3.99/任务却无智能指数提升</h2>
+  <blockquote class="quote"><p>&quot;Low to max spans 12 points, with low to medium adding 9 points for $1.29 more per task... Moving from high to max adds $3.99 per task with no jump in the Artificial Analysis Intelligence Index&quot;；&quot;At top effort, Grok 5 is the fastest of the four models, with a Time per Task of 10 minutes at max vs. 19 for GPT-6.3 Astra (max), 22 for Gemini 4 Neon (xhigh) and 28 for Claude Opus 5.6 (max)&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是对昨日 Grok 5 发布（幻觉率/FrontierSWE 排名）的后续量化补充。对做 agent 成本核算的人有直接价值：effort 档位不是单调收益，high→max 是纯烧钱；同时&quot;每任务耗时&quot;在 max 档反而是四家里最快的，说明延迟与成本可以解耦，选档应看任务类型而非默认拉满。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2139211257718976925" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-2" data-cat="行业趋势">
+  <div class="item-meta">
+    <span class="item-idx">02</span>
+    <span class="tag tag-amber">行业趋势</span>
+  </div>
+  <h2 class="item-title">PersonalOSWorld 基准：最强多模态模型子任务成功率 64.7%，完整任务仅 24.5%</h2>
+  <blockquote class="quote"><p>&quot;Across eight evaluated multimodal models, the strongest achieved: 64.7% subtask success. But only 24.5% full-task success.&quot;；&quot;It also tests whether it respects permissions, handles delayed responses, remembers standing rules and resists pressure to bypass them.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>基准设计值得抄——46 个模拟个人环境、约一年演化用户历史、12+ 桌面/Web 应用、102 个跨 4–8 会话的任务。核心结论对 agent 工程是硬约束：单步能力不等于流程可靠性，eval 应把&quot;跨会话保持上下文、遵守常驻规则、抵抗越权压力&quot;纳入指标，而不是只测点击正确率。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2139242125447643227" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-3" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">03</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">Grok 5 单段提示词生成完整 Diablo 式 ARPG（UE5），15 小时无人值守</h2>
+  <blockquote class="quote"><p>&quot;I wrote one paragraph. Grok 5 wrote the game.&quot;；&quot;It started by researching what makes ARPGs addictive and wrote its own game design document. Then it split the work across parallel agents for gameplay, the world, UI, effects, audio and cutscenes.&quot;；&quot;When a test run crashed 55 minutes in, it traced the crash to a conflict between asset packs inside Unreal&#x27;s renderer, fixed it and ran the full test again.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>可复用的不是&quot;AI 做游戏&quot;，而是它的执行结构：先自写设计文档 → 按子系统拆并行 agent → 自建 C 模拟层跑 1000+ 局调平衡 → 用 bot 走真实鼠标键盘手柄输入做端到端测试 → 崩溃后自行定位并重跑。这套&quot;设计文档 + 并行分工 + 仿真调参 + 真实输入回归&quot;的骨架，对任何长任务 agent 项目都适用。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2139169991530586526" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-4" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">04</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">Grok 5 从零写 WebGPU 冲浪游戏：纯 JS + WGSL，零运行时依赖，RTX 5090 上约 200fps</h2>
+  <blockquote class="quote"><p>&quot;It&#x27;s a custom WebGPU engine Grok 5 wrote from scratch in plain JavaScript and WGSL, with zero runtime dependencies.&quot;；&quot;A 4.4 m barrel built from 128 precomputed cross-sections swept along the crest&quot;；&quot;Raymarched volumetric whitewater with up to 390,000 GPU particles for spray and mist&quot;；&quot;All the sound is synthesized in code&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>一个可验证的&quot;代码即资产&quot;样本——渲染器与 120Hz 物理共用同一波形数据，音效全部代码合成，无外部资源。作者称将公开引擎源码，值得等一手看 agent 生成的图形代码可维护性如何。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2139181775431848238" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-5" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">05</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">Grok Bot 两次致电 Delta 解决胰岛素泵乘客的座位问题，全程 $0</h2>
+  <blockquote class="quote"><p>&quot;Grok Bot called Delta for me. Twice.&quot;；&quot;Call 2: a medical request and a supervisor later, it found out she was on standby for our second flight. I didn&#x27;t even know. No confirmed seat at all. Delta took her off standby, confirmed her seat, and put her right next to me.&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>这是昨日&quot;Grok Bot 打电话预约牙医被前台质疑身份&quot;的后续对照案例——同一能力在需要升级到主管、涉及医疗请求的场景里跑通了。对语音 agent 的启示：真正的难点是&quot;何时要求转主管/升级&quot;，以及在没有明确授权边界时如何表述身份；这次成功的关键是它把问题升级到了人。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2139207268813955444" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-6" data-cat="中国相关">
+  <div class="item-meta">
+    <span class="item-idx">06</span>
+    <span class="tag tag-rose">中国相关</span>
+  </div>
+  <h2 class="item-title">一人用 AI 做微信小游戏上架复盘：卡点不在写代码，在包体、审核与资质</h2>
+  <blockquote class="quote"><p>&quot;一个人用 AI 做小游戏，真正卡人的不是写代码，是包体、审核和上架。&quot;；&quot;dsh-game-studio｜微信预审先体检…自动拦主包超 4MB、右上角胶囊遮挡、真机黑屏这些最容易被打回的问题&quot;；&quot;提醒一句：纯广告变现个人主体不用等版号，一旦接内购就要企业主体和版号。&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>一份带具体数字的落地清单（OpenGame 8361★ / Phaser 41260★ / three.js 123886★ / Cocos Creator / Awesome GameDev Agent Skills 20016★ / Claude Code Game Studios 45477★）。工程上最有用的是&quot;主包 4MB 上限、胶囊遮挡、真机黑屏&quot;这三条预审硬约束，以及&quot;逻辑写进 TypeScript 和 JSON，别藏在编辑器面板点选里，AI 才改得动&quot;这条对 agent 友好性的设计建议。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2139241840113308060" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-7" data-cat="工具更新">
+  <div class="item-meta">
+    <span class="item-idx">07</span>
+    <span class="tag tag-green">工具更新</span>
+  </div>
+  <h2 class="item-title">给 Claude Code / Codex 装 6 个设计类 GitHub 项目（含&quot;去 AI 味&quot;规则集）</h2>
+  <blockquote class="quote"><p>&quot;Hallmark｜专治 AI 味 告别千篇一律的渐变背景、大圆角和三栏卡片&quot;；&quot;Vercel Agent Skills｜设计验收 100 多条规则检查交互、性能和用户体验&quot;；&quot;Playwright CLI｜自动测试 让 AI 自己打开浏览器，点击、操作、截图、验收&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>与昨日 Impeccable（63 条规则、不调模型抓 AI 痕迹）属同一路线的补充清单，新增点在于把&quot;设计规范参考 → 配色字体匹配 → 去 AI 味 → 细节打磨 → 规则验收 → 浏览器自动验收&quot;串成了一条链。其中 Playwright CLI 那环是闭环关键：让 agent 自己截图验收，而不是靠人肉说&quot;这里有点丑&quot;。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2139241780373856682" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+
+<article class="item" id="item-8" data-cat="关注动态">
+  <div class="item-meta">
+    <span class="item-idx">08</span>
+    <span class="tag tag-violet">关注动态</span>
+  </div>
+  <h2 class="item-title">Grok 5 把建筑草图转成可换材质、可换时段的多角度 3D 渲染与视频</h2>
+  <blockquote class="quote"><p>&quot;Another Grok 5 test: turn an architectural sketch into a full 3D render (and video). It can simulate the scene from many different angles / times of day + make swapping materials easy. All rendered in code!&quot;</p></blockquote>
+  <div class="take"><span class="take-k">实用点</span><p>与 ITEM4 同属&quot;代码生成即渲染&quot;路线，但落点是专业工作流（建筑方案汇报）。值得关注的是&quot;材质可替换 + 多时段光照&quot;这种参数化输出，比单张效果图更接近可交付物；作者判断这&quot;可能成为建筑师向客户展示方案的默认方式&quot;，属个人判断，尚无客户侧验证。</p></div>
+  <div class="item-src">
+    <span class="handle">@unknown</span>
+    <span class="src-links"><a class="src" href="https://x.com/i/web/status/2139177056726548780" target="_blank" rel="noopener">原文1</a></span>
+  </div>
+</article>
+
+    </div>
+    
+<aside class="close-box">
+  <p class="close-k">今日只看一条</p>
+  <p class="close-v">今天若只点开一条，点 ITEM2 的 PersonalOSWorld——64.7% 子任务 vs 24.5% 完整任务这个落差，比任何模型榜单都更能说明你现在的 agent eval 漏了什么。
+
+---
+
+_Source: X via free cookie CLI + DeepSeek. Hosted on GitHub Pages._</p>
+</aside>
+
+  </div>
+
+  <aside class="toc-side" aria-label="目录">
+    <p class="toc-label">本篇目录</p>
+    <nav class="toc"><a href="#item-1" class="toc-a"><span class="toc-i">01</span><span class="toc-t">Grok 5 成本-智能曲线拆解：低 effort 领先，max 档多花 $3.99/任务却无智能指数提升</span></a><a href="#item-2" class="toc-a"><span class="toc-i">02</span><span class="toc-t">PersonalOSWorld 基准：最强多模态模型子任务成功率 64.7%，完整任务仅 24.5%</span></a><a href="#item-3" class="toc-a"><span class="toc-i">03</span><span class="toc-t">Grok 5 单段提示词生成完整 Diablo 式 ARPG（UE5），15 小时无人值守</span></a><a href="#item-4" class="toc-a"><span class="toc-i">04</span><span class="toc-t">Grok 5 从零写 WebGPU 冲浪游戏：纯 JS + WGSL，零运行时依赖，RTX 5090 上约 200fps</span></a><a href="#item-5" class="toc-a"><span class="toc-i">05</span><span class="toc-t">Grok Bot 两次致电 Delta 解决胰岛素泵乘客的座位问题，全程 $0</span></a><a href="#item-6" class="toc-a"><span class="toc-i">06</span><span class="toc-t">一人用 AI 做微信小游戏上架复盘：卡点不在写代码，在包体、审核与资质</span></a><a href="#item-7" class="toc-a"><span class="toc-i">07</span><span class="toc-t">给 Claude Code / Codex 装 6 个设计类 GitHub 项目（含&quot;去 AI 味&quot;规则集）</span></a><a href="#item-8" class="toc-a"><span class="toc-i">08</span><span class="toc-t">Grok 5 把建筑草图转成可换材质、可换时段的多角度 3D 渲染与视频</span></a></nav>
+  </aside>
+</div>
+
+    </main>
+
+    <footer class="foot">
+      <p>Cookie → DeepSeek → Pages · built 2027-01-02 06:07 UTC</p>
+      <p class="foot-links">
+        <a href="https://dotrunghuy.github.io/X-daily-digest/">站点</a>
+        <span>·</span>
+        <a href="https://github.com/DoTrungHuy/X-daily-digest">GitHub</a>
+      </p>
+    </footer>
+  </div>
+  <script src="app.js?v=20260712c" defer></script>
+</body>
+</html>
